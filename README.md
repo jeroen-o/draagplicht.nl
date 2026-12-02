@@ -5,4 +5,4 @@ Statische site (GitHub Pages, geen build-stap).
 - `index.html` — homepage
 - `fiscaal-paspoort/index.html` — Fiscaal Paspoort (EWR Stappenplan-tool v3.77)
 - `fiscaal-paspoort-3-77/` — doorverwijzing van de oude URL
-- `favicon.svg`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png`, `logo.svg`, `og-image.png` — logo, favicon en deelafbeelding
+- `favicon.svg`, `favicon-32.png`, `icon-192.png`, `apple-touch-icon.png`, `logo.svg`, `og-image.jpg` — logo, favicon en deelafbeelding
