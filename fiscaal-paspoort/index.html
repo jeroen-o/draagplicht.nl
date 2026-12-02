@@ -1841,7 +1841,7 @@
   .dp-links a { color: var(--c-ink); text-decoration: none; white-space: nowrap; }
   .dp-links a:hover { color: #2c7d85; }
   .dp-links a[aria-current] { color: #2c7d85; }
-  @media (max-width: 640px) { .dp-nav-inner { padding: 6px 14px; min-height: 48px; } .dp-brand { font-size: 15px; } .dp-brand svg { width: 36px; height: 22px; } .dp-links { gap: 14px; font-size: 12.5px; } .dp-links .dp-opt { display: none; } }
+  @media (max-width: 640px) { .dp-nav-inner { padding: 6px 14px; min-height: 48px; } .dp-brand { font-size: 15px; } .dp-brand svg { width: 36px; height: 22px; } .dp-links { gap: 14px; font-size: 12.5px; } .dp-links .dp-opt { display: none; } .dp-links a { padding: 12px 2px; } }
   @media print { .dp-nav { display: none !important; } }
 
   /* ---------- App-shell ---------- */
@@ -5139,13 +5139,21 @@
     .confirm-dialog { padding: 18px 16px; }
 
     /* Dropdown-menu's: breder op mobiel voor beter aanklikken */
-    .icon-dropdown-menu { min-width: 180px; }
+    .icon-dropdown-menu { min-width: 180px; max-width: calc(100vw - 16px); }
+    /* Afdrukmenu over de volle breedte van de header, zodat het op een
+       smal scherm niet rechts buiten beeld valt. */
+    .app-header { position: relative; }
+    #print-dropdown { position: static; }
+    #print-menu { left: 0; right: 0; min-width: 0; top: calc(100% - 6px); }
     .icon-dropdown-item { padding: 10px 12px; font-size: 14px; }
   }
 
   /* ----- Kleine telefoon (≤ 400px) ----- */
   @media screen and (max-width: 400px) {
     .app { padding: 0 8px 48px; }
+    /* Zeven header-knoppen passen niet naast de naam: naam verbergen (de
+       site-header erboven toont Draagplicht.nl al). */
+    .brand-text { display: none; }
     .stepper { padding: 4px; }
     .step-pill { padding: 7px 2px; }
     .step-pill.active .step-label { max-width: 56px; font-size: 10px; }
