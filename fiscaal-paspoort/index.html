@@ -27,7 +27,7 @@
 <meta name="twitter:description" content="Breng het eigenwoningverleden van beide partners in 6 stappen in beeld: eigenwoningreserve, overgangsrecht en aflossingsstand, tot en met het Fiscaal Paspoort en de draagplichtovereenkomst." />
 <meta name="twitter:image" content="https://jeroen-o.github.io/draagplicht.nl/og-image.jpg" />
 <!--
-  EWR Stappenplan-tool v3.77 — productie-release (live)
+  EWR Stappenplan-tool v3.78 — productie-release (live)
   ----------------------------------------------------
   Implementatie van het Stappenplan "toepassen eigenwoningverleden" voor
   Nederlandse hypotheekadviseurs (Wet IB 2001).
@@ -50,6 +50,15 @@
     • BEWS-overschot blijft in fiscaal paspoort (NIET box 3)
     • Persoonsnamen via centrale naamVan() helper, fallback "Aanvrager/Partner"
     • Info-popovers via centraal GLOSSARY-object (single source of truth)
+
+  Changelog v3.77 → v3.78:
+    - [feature] Adviseursprofiel (knop in de header): logo, naam adviseur, kantoor en
+      contactgegevens. Los van het dossier — "Wissen" laat het profiel staan.
+    - [feature] Losse voorpagina in het Inventarisatierapport en het Consumentenrapport
+      met logo, rapporttitel, klantnamen en de gegevens van de adviseur (aan/uit te zetten).
+    - [feature] Adviseursprofiel exporteren als JSON-bestand en weer importeren. Wordt
+      ook in de browser bewaard als localStorage beschikbaar is (niet in een sandboxed
+      iframe zoals Google Sites; daar is importeren het alternatief).
 
   Changelog v3.76 → v3.77:
     - [fix] Vordering (stap 5 + document "Overeenkomst onderlinge vordering") in de
@@ -1820,6 +1829,20 @@
     -webkit-font-smoothing: antialiased;
   }
 
+  /* ---------- Site-header (Draagplicht.nl) ----------
+     Niet sticky: schuift mee weg, zodat de eigen sticky navigatiebalk van
+     de tool (top: 0) ongewijzigd blijft werken. */
+  .dp-nav { background: #fdfbf7; border-bottom: 1px solid var(--c-line); }
+  .dp-nav-inner { max-width: 1240px; margin: 0 auto; padding: 8px 28px; min-height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .dp-brand { display: inline-flex; align-items: center; gap: 10px; font-family: Georgia, 'Times New Roman', serif; font-size: 18px; font-weight: 600; color: #5e1c2a; text-decoration: none; white-space: nowrap; }
+  .dp-brand svg { width: 44px; height: 27px; display: block; }
+  .dp-links { display: flex; align-items: center; gap: 20px; font-size: 13.5px; font-weight: 600; }
+  .dp-links a { color: var(--c-ink); text-decoration: none; white-space: nowrap; }
+  .dp-links a:hover { color: #2c7d85; }
+  .dp-links a[aria-current] { color: #2c7d85; }
+  @media (max-width: 640px) { .dp-nav-inner { padding: 6px 14px; min-height: 48px; } .dp-brand { font-size: 15px; } .dp-brand svg { width: 36px; height: 22px; } .dp-links { gap: 14px; font-size: 12.5px; } .dp-links .dp-opt { display: none; } }
+  @media print { .dp-nav { display: none !important; } }
+
   /* ---------- App-shell ---------- */
   .app {
     max-width: 1240px;
@@ -2141,6 +2164,23 @@
 
   /* EWR-rekenhulp */
   .ewr-calc-btn { margin-top: 6px; background: none; border: 0; padding: 0; color: #2c7d85; font-size: 12px; font-weight: 600; cursor: pointer; text-align: left; text-decoration: underline; }
+  /* Adviseursprofiel-dialoog */
+  .adv-dialog { max-width: 640px; }
+  .adv-dialog .adv-intro { margin-bottom: 14px; }
+  .adv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; margin-bottom: 14px; }
+  .adv-grid label { font-size: 12px; color: var(--c-ink-soft); display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .adv-grid .adv-breed { grid-column: 1 / -1; }
+  .adv-logo-rij { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; padding: 12px; border: 1px dashed var(--c-line-strong); border-radius: var(--radius-sm); background: var(--c-bg); }
+  .adv-logo-preview { width: 150px; height: 72px; flex: none; display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid var(--c-line); border-radius: var(--radius-sm); font-size: 11px; color: var(--c-mute); overflow: hidden; }
+  .adv-logo-preview img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+  .adv-logo-knoppen { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .adv-logo-hint { flex-basis: 100%; font-size: 11px; color: var(--c-mute); }
+  .adv-check { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--c-ink); margin-bottom: 16px; cursor: pointer; }
+  .adv-check input { width: 16px; height: 16px; flex: none; }
+  .adv-actions { justify-content: space-between; flex-wrap: wrap; }
+  .adv-actions > div { display: flex; gap: 8px; flex-wrap: wrap; }
+  .adv-opslag-hint { font-size: 11px; color: var(--c-mute); margin: 10px 0 0 !important; }
+  @media (max-width: 560px) { .adv-grid { grid-template-columns: 1fr; } }
   .ewr-calc-dialog { max-width: 520px; }
   .ewr-calc-dialog .ewr-calc-intro { margin-bottom: 12px; }
   .ewr-calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; margin-bottom: 12px; }
@@ -5143,6 +5183,18 @@
 </head>
 <body>
 
+<nav class="dp-nav" aria-label="Draagplicht.nl">
+  <div class="dp-nav-inner">
+    <a class="dp-brand" href="../"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1276 790"><clipPath id="dpm"><path d="M200 0H1276V675A115 115 0 0 1 1161 790H0V200A200 200 0 0 1 200 0Z"/></clipPath><g clip-path="url(#dpm)"><rect width="1276" height="790" fill="#35838f"/><path d="M0 720L403 267 823 502 1276 50V790H0Z" fill="#5b1a22"/><polyline points="-40,765 403,267 823,502 1316,10" fill="none" stroke="#fff" stroke-width="80" stroke-linejoin="round"/><circle cx="403" cy="267" r="112" fill="#fff"/><circle cx="823" cy="502" r="112" fill="#fff"/></g></svg>
+Draagplicht.nl</a>
+    <div class="dp-links">
+      <a href="../">Home</a>
+      <a class="dp-opt" href="./" aria-current="page">Fiscaal Paspoort</a>
+      <a href="../contact/">Contact</a>
+    </div>
+  </div>
+</nav>
+
 <div class="app">
 
   <!-- ====== Sticky navigatiebalk ====== -->
@@ -5218,6 +5270,15 @@
         </svg>
       </button>
       <input type="file" id="input-import-json" accept="application/json,.json" hidden />
+      <button class="icon-btn" id="btn-adviseur" title="Adviseursprofiel — logo en contactgegevens voor de voorpagina van rapporten" aria-label="Adviseursprofiel" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2"/>
+          <circle cx="8.5" cy="10.5" r="2.2"/>
+          <path d="M4.8 16.5c.6-1.8 2-2.7 3.7-2.7s3.1.9 3.7 2.7"/>
+          <line x1="15" y1="9.5" x2="19" y2="9.5"/>
+          <line x1="15" y1="13.5" x2="19" y2="13.5"/>
+        </svg>
+      </button>
       <button class="icon-btn" id="btn-reset" title="Wissen — alle ingevoerde gegevens verwijderen" aria-label="Wissen">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
           <polyline points="1 4 1 10 7 10"/>
@@ -6188,6 +6249,48 @@
       <button type="button" class="btn" id="ewr-calc-annuleer">Annuleren</button>
       <button type="button" class="btn btn-primary" id="ewr-calc-overnemen">Overnemen in EWR-bedrag</button>
     </div>
+  </div>
+</div>
+
+<!-- Adviseursprofiel (logo + contactgegevens voor de voorpagina van rapporten) -->
+<div class="confirm-overlay" id="adv-overlay" hidden>
+  <div class="confirm-dialog adv-dialog" role="dialog" aria-modal="true" aria-labelledby="adv-title">
+    <h3 id="adv-title">Adviseursprofiel</h3>
+    <p class="adv-intro">Deze gegevens komen op de voorpagina van het Inventarisatierapport en het Consumentenrapport. Het profiel staat los van het dossier: "Wissen" laat het staan.</p>
+    <div class="adv-logo-rij">
+      <div class="adv-logo-preview" id="adv-logo-preview">Geen logo</div>
+      <div class="adv-logo-knoppen">
+        <button type="button" class="btn btn-sm" id="adv-logo-kies">Logo kiezen…</button>
+        <button type="button" class="btn btn-sm" id="adv-logo-wis" hidden>Logo verwijderen</button>
+        <input type="file" id="adv-logo-input" accept="image/png,image/jpeg,image/svg+xml,image/webp,image/gif" hidden />
+        <span class="adv-logo-hint">PNG, JPG, SVG of WebP. Grote afbeeldingen worden automatisch verkleind.</span>
+      </div>
+    </div>
+    <div class="adv-grid">
+      <label>Naam adviseur<input type="text" id="adv-naam" maxlength="120" autocomplete="name" /></label>
+      <label>Functie<input type="text" id="adv-functie" maxlength="120" placeholder="bv. Erkend Financieel Adviseur" /></label>
+      <label class="adv-breed">Kantoor / bedrijfsnaam<input type="text" id="adv-kantoor" maxlength="160" autocomplete="organization" /></label>
+      <label>Telefoon<input type="text" id="adv-telefoon" maxlength="40" inputmode="tel" autocomplete="tel" /></label>
+      <label>E-mail<input type="text" id="adv-email" maxlength="160" inputmode="email" autocomplete="email" /></label>
+      <label class="adv-breed">Website<input type="text" id="adv-website" maxlength="160" inputmode="url" placeholder="www.voorbeeld.nl" /></label>
+      <label>Adres<input type="text" id="adv-adres" maxlength="160" placeholder="Straat en huisnummer" /></label>
+      <label>Postcode en plaats<input type="text" id="adv-postcodePlaats" maxlength="120" /></label>
+      <label>AFM-vergunningnummer<input type="text" id="adv-afm" maxlength="40" inputmode="numeric" /></label>
+      <label>KvK-nummer<input type="text" id="adv-kvk" maxlength="40" inputmode="numeric" /></label>
+    </div>
+    <label class="adv-check"><input type="checkbox" id="adv-voorblad" checked /> Voorpagina toevoegen aan de rapporten</label>
+    <div class="confirm-actions adv-actions">
+      <div>
+        <button type="button" class="btn" id="adv-export" title="Profiel opslaan als JSON-bestand">Opslaan als bestand</button>
+        <button type="button" class="btn" id="adv-import" title="Eerder opgeslagen profiel uploaden">Uploaden…</button>
+        <input type="file" id="adv-import-input" accept="application/json,.json" hidden />
+      </div>
+      <div>
+        <button type="button" class="btn" id="adv-annuleer">Annuleren</button>
+        <button type="button" class="btn btn-primary" id="adv-bewaar">Toepassen</button>
+      </div>
+    </div>
+    <p class="adv-opslag-hint" id="adv-opslag-hint"></p>
   </div>
 </div>
 
@@ -7492,6 +7595,286 @@ function ensureNlDatePickers() {
     }
   });
 }
+
+/* ---------- Adviseursprofiel + voorpagina van rapporten ---------- */
+// Het profiel van de adviseur (logo, naam, contactgegevens) staat bewust LOS
+// van het dossier: het hoort bij de adviseur, niet bij de klant. Daarom een
+// eigen opslagsleutel en een eigen JSON-export/-import; "Wissen" en het
+// importeren van een dossier laten het profiel ongemoeid.
+const ADVISEUR_KEY = 'ewr-adviseursprofiel-v1';
+const ADVISEUR_BESTANDSTYPE = 'ewr-adviseursprofiel';
+const _ADV_VELDEN = ['naam', 'functie', 'kantoor', 'telefoon', 'email', 'website', 'adres', 'postcodePlaats', 'afm', 'kvk'];
+const _ADV_LOGO_MAX = 600000;   // tekens data-URL (ruim 400 kB afbeelding)
+const _ADV_LOGO_RE = /^data:image\/(png|jpeg|webp|gif|svg\+xml);base64,[A-Za-z0-9+/=]+$/;
+function _leegAdviseur() {
+  const o = { logo: '', voorblad: true };
+  _ADV_VELDEN.forEach(k => { o[k] = ''; });
+  return o;
+}
+// Alleen bekende velden overnemen, als platte tekst met een maximale lengte;
+// het logo moet een base64-afbeelding zijn. Zo kan een geüpload bestand geen
+// onverwachte inhoud in het rapport zetten.
+function _normAdviseur(bron) {
+  const o = _leegAdviseur();
+  if (!bron || typeof bron !== 'object') return o;
+  _ADV_VELDEN.forEach(k => {
+    if (typeof bron[k] === 'string' || typeof bron[k] === 'number') o[k] = String(bron[k]).replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, 200);
+  });
+  if (typeof bron.logo === 'string' && bron.logo.length <= _ADV_LOGO_MAX && _ADV_LOGO_RE.test(bron.logo)) o.logo = bron.logo;
+  o.voorblad = bron.voorblad !== false;
+  return o;
+}
+let adviseurProfiel = _leegAdviseur();
+(function _laadAdviseur() {
+  if (!STORAGE_OK) return;
+  try {
+    const raw = localStorage.getItem(ADVISEUR_KEY);
+    if (raw) adviseurProfiel = _normAdviseur(JSON.parse(raw));
+  } catch (e) { console.warn('Adviseursprofiel laden faalde:', e); }
+})();
+function _bewaarAdviseur() {
+  if (!STORAGE_OK) return false;
+  try { localStorage.setItem(ADVISEUR_KEY, JSON.stringify(adviseurProfiel)); return true; }
+  catch (e) { console.warn('Adviseursprofiel bewaren faalde:', e); return false; }
+}
+function _adviseurHeeftGegevens(a) {
+  return !!(a.logo || _ADV_VELDEN.some(k => a[k]));
+}
+
+// CSS + HTML van de voorpagina; worden in de rapport-templates ingevoegd.
+// Staat het voorblad uit, dan leveren beide een lege string op en is het
+// rapport identiek aan voorheen.
+function _voorbladCss() {
+  if (!adviseurProfiel.voorblad) return '';
+  return `
+  .voorblad { max-width: 960px; min-height: 1180px; margin: 24px auto; padding: 64px 72px; background: #fff; border: 1px solid #e0e6ed; border-radius: 14px; box-shadow: 0 4px 18px rgba(26,35,50,0.06); display: flex; flex-direction: column; color: #1a2332; }
+  .vb-top { min-height: 110px; display: flex; align-items: flex-start; }
+  .vb-logo { max-width: 300px; max-height: 110px; object-fit: contain; display: block; }
+  .vb-kantoor-kop { font-size: 24px; font-weight: 700; letter-spacing: -0.01em; }
+  .vb-midden { margin: auto 0; padding: 48px 0; }
+  .vb-label { font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #2c7d85; }
+  .vb-streep { width: 64px; height: 4px; background: #2c7d85; border-radius: 2px; margin: 18px 0 26px; }
+  .vb-titel { font-size: 46px; line-height: 1.08; font-weight: 800; letter-spacing: -0.025em; margin: 0; }
+  .vb-namen { font-size: 26px; font-weight: 600; margin-top: 18px; color: #3d4e63; }
+  .vb-regels { margin-top: 22px; font-size: 14.5px; color: #6b7a8d; line-height: 1.7; }
+  .vb-adviseur { border-top: 1px solid #e0e6ed; padding-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 40px; font-size: 14px; line-height: 1.65; color: #3d4e63; }
+  .vb-adv-label { grid-column: 1 / -1; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #6b7a8d; }
+  .vb-adv-naam { font-size: 18px; font-weight: 700; color: #1a2332; }
+  .vb-adviseur a { color: inherit; text-decoration: none; border-bottom: 1px solid #b2dde0; }
+  .vb-adv-klein { font-size: 12.5px; color: #6b7a8d; margin-top: 6px; }
+  @media (max-width: 640px) {
+    .voorblad { padding: 36px 24px; min-height: 0; margin: 16px; }
+    .vb-titel { font-size: 32px; }
+    .vb-adviseur { grid-template-columns: 1fr; }
+  }
+  @media print {
+    .voorblad { max-width: none; min-height: 0; height: 262mm; margin: 0; padding: 14mm 12mm; border: none; border-radius: 0; box-shadow: none; break-after: page; page-break-after: always; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  }
+`;
+}
+function _voorbladHtml({ label = '', titel = '', namen = '', regels = [], adviseurLabel = 'Adviseur' } = {}) {
+  const a = adviseurProfiel;
+  if (!a.voorblad) return '';
+  const esc = escapeHtml;
+  const top = a.logo
+    ? `<img class="vb-logo" src="${esc(a.logo)}" alt="${esc(a.kantoor || 'Logo')}">`
+    : (a.kantoor ? `<div class="vb-kantoor-kop">${esc(a.kantoor)}</div>` : '');
+  const regelsHtml = regels.filter(Boolean).map(r => `<div>${esc(r)}</div>`).join('');
+  let adviseurHtml = '';
+  if (_adviseurHeeftGegevens(a)) {
+    const wie = [
+      a.naam ? `<div class="vb-adv-naam">${esc(a.naam)}</div>` : '',
+      a.functie ? `<div>${esc(a.functie)}</div>` : '',
+      a.kantoor ? `<div>${esc(a.kantoor)}</div>` : '',
+      a.adres ? `<div>${esc(a.adres)}</div>` : '',
+      a.postcodePlaats ? `<div>${esc(a.postcodePlaats)}</div>` : ''
+    ].join('');
+    const telHref = a.telefoon.replace(/[^0-9+]/g, '');
+    const webHref = /^https?:\/\//i.test(a.website) ? a.website : 'https://' + a.website;
+    const mailOk = /^[^\s@<>"']+@[^\s@<>"']+$/.test(a.email);
+    const nummers = [a.afm ? 'AFM-vergunningnummer ' + a.afm : '', a.kvk ? 'KvK ' + a.kvk : ''].filter(Boolean).join(' · ');
+    const contact = [
+      a.telefoon ? `<div>${telHref ? `<a href="tel:${esc(telHref)}">${esc(a.telefoon)}</a>` : esc(a.telefoon)}</div>` : '',
+      a.email ? `<div>${mailOk ? `<a href="mailto:${esc(a.email)}">${esc(a.email)}</a>` : esc(a.email)}</div>` : '',
+      a.website ? `<div><a href="${esc(webHref)}" target="_blank" rel="noopener">${esc(a.website)}</a></div>` : '',
+      nummers ? `<div class="vb-adv-klein">${esc(nummers)}</div>` : ''
+    ].join('');
+    adviseurHtml = `<div class="vb-adviseur"><div class="vb-adv-label">${esc(adviseurLabel)}</div><div>${wie}</div><div>${contact}</div></div>`;
+  }
+  return `<section class="voorblad" aria-label="Voorpagina">
+    <div class="vb-top">${top}</div>
+    <div class="vb-midden">
+      <div class="vb-label">${esc(label)}</div>
+      <div class="vb-streep"></div>
+      <h1 class="vb-titel">${esc(titel)}</h1>
+      <div class="vb-namen">${esc(namen)}</div>
+      <div class="vb-regels">${regelsHtml}</div>
+    </div>
+    ${adviseurHtml}
+  </section>`;
+}
+
+// ---- Dialoog ----
+// _advConcept is de werkkopie van het logo zolang de dialoog open is; de
+// tekstvelden worden pas bij "Toepassen" / "Opslaan als bestand" uitgelezen.
+let _advConceptLogo = '';
+function _advVulFormulier(a) {
+  _ADV_VELDEN.forEach(k => { const el = document.getElementById('adv-' + k); if (el) el.value = a[k] || ''; });
+  document.getElementById('adv-voorblad').checked = a.voorblad !== false;
+  _advConceptLogo = a.logo || '';
+  _advToonLogo();
+}
+function _advLeesFormulier() {
+  const o = { logo: _advConceptLogo, voorblad: document.getElementById('adv-voorblad').checked };
+  _ADV_VELDEN.forEach(k => { const el = document.getElementById('adv-' + k); o[k] = el ? el.value : ''; });
+  return _normAdviseur(o);
+}
+function _advToonLogo() {
+  const box = document.getElementById('adv-logo-preview');
+  const wis = document.getElementById('adv-logo-wis');
+  if (!box) return;
+  box.textContent = '';
+  if (_advConceptLogo) {
+    const img = document.createElement('img');
+    img.src = _advConceptLogo; img.alt = 'Logo';
+    box.appendChild(img);
+  } else {
+    box.textContent = 'Geen logo';
+  }
+  if (wis) wis.hidden = !_advConceptLogo;
+}
+function _advOpen() {
+  const o = document.getElementById('adv-overlay');
+  if (!o) return;
+  _advVulFormulier(adviseurProfiel);
+  const hint = document.getElementById('adv-opslag-hint');
+  if (hint) hint.textContent = STORAGE_OK
+    ? 'Het profiel wordt bewaard in deze browser. Met "Opslaan als bestand" neem je het mee naar een andere computer of browser.'
+    : 'Deze omgeving kan niets in de browser bewaren. Gebruik "Opslaan als bestand" en upload het profiel bij een volgende sessie opnieuw.';
+  o.removeAttribute('hidden');
+  // Zelfde verankering als de andere dialogen: de tool kan in een paginahoog
+  // iframe draaien, dus niet blind centreren in de viewport.
+  const docH = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
+  o.style.height = docH + 'px';
+  const anchorY = (typeof _lastPointerPageY !== 'undefined' && _lastPointerPageY != null) ? _lastPointerPageY : 0;
+  o.style.paddingTop = Math.max(16, Math.min(anchorY - 40, docH - 720)) + 'px';
+  requestAnimationFrame(() => {
+    try { o.querySelector('.confirm-dialog').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (_) {}
+    try { document.getElementById('adv-naam').focus({ preventScroll: true }); } catch (_) {}
+  });
+}
+function _advSluit() {
+  const o = document.getElementById('adv-overlay');
+  if (o) o.setAttribute('hidden', '');
+  try { document.getElementById('btn-adviseur').focus({ preventScroll: true }); } catch (_) {}
+}
+// Rasterafbeeldingen verkleinen tot max. 600×300 px (PNG) zodat het profiel-
+// bestand klein blijft; SVG blijft ongewijzigd (schaalt verliesvrij).
+function _advLeesLogo(file) {
+  return new Promise((resolve, reject) => {
+    if (!/^image\/(png|jpeg|webp|gif|svg\+xml)$/.test(file.type)) { reject(new Error('type')); return; }
+    const fr = new FileReader();
+    fr.onerror = () => reject(new Error('lezen'));
+    fr.onload = () => {
+      const dataUrl = String(fr.result || '');
+      if (file.type === 'image/svg+xml') {
+        if (dataUrl.length > _ADV_LOGO_MAX) reject(new Error('groot')); else resolve(dataUrl);
+        return;
+      }
+      const img = new Image();
+      img.onerror = () => reject(new Error('lezen'));
+      img.onload = () => {
+        const f = Math.min(1, 600 / img.naturalWidth, 300 / img.naturalHeight);
+        const w = Math.max(1, Math.round(img.naturalWidth * f)), h = Math.max(1, Math.round(img.naturalHeight * f));
+        const c = document.createElement('canvas');
+        c.width = w; c.height = h;
+        c.getContext('2d').drawImage(img, 0, 0, w, h);
+        const uit = c.toDataURL('image/png');
+        if (uit.length > _ADV_LOGO_MAX) reject(new Error('groot')); else resolve(uit);
+      };
+      img.src = dataUrl;
+    };
+    fr.readAsDataURL(file);
+  });
+}
+document.addEventListener('click', (e) => {
+  const t = e.target;
+  if (t.closest && t.closest('#btn-adviseur')) { _advOpen(); return; }
+  const o = document.getElementById('adv-overlay');
+  if (!o || o.hasAttribute('hidden')) return;
+  if (t.id === 'adv-annuleer' || t.id === 'adv-overlay') { _advSluit(); return; }
+  if (t.id === 'adv-logo-kies') { document.getElementById('adv-logo-input').click(); return; }
+  if (t.id === 'adv-logo-wis') { _advConceptLogo = ''; _advToonLogo(); return; }
+  if (t.id === 'adv-import') { document.getElementById('adv-import-input').click(); return; }
+  if (t.id === 'adv-bewaar') {
+    adviseurProfiel = _advLeesFormulier();
+    const ok = _bewaarAdviseur();
+    _advSluit();
+    showToast(ok ? 'Adviseursprofiel bewaard in deze browser' : 'Adviseursprofiel toegepast — sla het op als bestand om het te bewaren');
+    return;
+  }
+  if (t.id === 'adv-export') {
+    try {
+      // Exporteren past het profiel ook meteen toe, zodat bestand en rapport gelijk zijn.
+      adviseurProfiel = _advLeesFormulier();
+      _bewaarAdviseur();
+      const data = JSON.stringify(Object.assign({ _type: ADVISEUR_BESTANDSTYPE, _versie: 1 }, adviseurProfiel), null, 2);
+      const url = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
+      const a = document.createElement('a');
+      const naamDeel = (adviseurProfiel.kantoor || adviseurProfiel.naam || '').replace(/[^a-z0-9]+/gi, '_').replace(/^_+|_+$/g, '').slice(0, 30);
+      a.href = url;
+      a.download = 'adviseursprofiel' + (naamDeel ? '-' + naamDeel : '') + '.json';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast('Adviseursprofiel opgeslagen als bestand');
+    } catch (err) {
+      console.error('Export adviseursprofiel faalde:', err);
+      showToast('Opslaan mislukt — zie console');
+    }
+  }
+});
+document.addEventListener('change', async (e) => {
+  const t = e.target;
+  if (t.id === 'adv-logo-input') {
+    const file = t.files && t.files[0];
+    t.value = '';
+    if (!file) return;
+    try {
+      _advConceptLogo = await _advLeesLogo(file);
+      _advToonLogo();
+    } catch (err) {
+      showToast(err && err.message === 'type' ? 'Kies een PNG-, JPG-, SVG- of WebP-afbeelding'
+        : err && err.message === 'groot' ? 'Dit logo is te groot — kies een kleiner bestand'
+        : 'Kon het logo niet inlezen');
+    }
+    return;
+  }
+  if (t.id === 'adv-import-input') {
+    const file = t.files && t.files[0];
+    t.value = '';
+    if (!file) return;
+    let parsed = null;
+    try { parsed = JSON.parse(await file.text()); } catch (_) { showToast('Ongeldig JSON-bestand — kon niet worden gelezen'); return; }
+    if (!parsed || typeof parsed !== 'object' || parsed._type !== ADVISEUR_BESTANDSTYPE) {
+      showToast(parsed && (parsed.p1 != null || parsed.woning != null)
+        ? 'Dit is een dossier — gebruik daarvoor de knop Importeren in de header'
+        : 'Dit lijkt geen adviseursprofiel');
+      return;
+    }
+    adviseurProfiel = _normAdviseur(parsed);
+    _bewaarAdviseur();
+    _advVulFormulier(adviseurProfiel);
+    showToast('Adviseursprofiel geüpload en toegepast');
+  }
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape') return;
+  const o = document.getElementById('adv-overlay');
+  if (o && !o.hasAttribute('hidden')) _advSluit();
+});
+
 
 /* ---------- Persist ---------- */
 function save() {
@@ -14805,6 +15188,7 @@ function _buildInventarisatieRapportHtml() {
   @media (max-width: 640px) {
     .inv-kolommen { grid-template-columns: 1fr; }
   }
+${_voorbladCss()}
 </style>
 </head>
 <body>
@@ -14815,6 +15199,8 @@ function _buildInventarisatieRapportHtml() {
     </div>
     <button class="btn-afdrukken" onclick="window.print()">Afdrukken / opslaan als PDF</button>
   </div>
+
+  ${_voorbladHtml({ label: 'Inventarisatie hypotheekdossier', titel: 'Inventarisatierapport', namen: namenTekst, regels: ['Opgesteld op ' + vandaag], adviseurLabel: 'Adviseur' })}
 
   <div class="hero">
     <div class="hero-inner">
@@ -15236,6 +15622,7 @@ function _buildConsumentenRapportHtml() {
     .sectie, .persoon-kaart, .ld-kaart, .voordeel-box, .termijn-rij, .sv-kaart, .uitleg-box, .samenvatting-balk { break-inside: avoid; }
     .hero-inner { max-width: none; }
   }
+${_voorbladCss()}
 </style></head><body>
 
 <div class="toolbar">
@@ -15248,6 +15635,8 @@ function _buildConsumentenRapportHtml() {
     Afdrukken / Opslaan als PDF
   </button>
 </div>
+
+${_voorbladHtml({ label: 'Persoonlijk hypotheekrapport', titel: 'Jouw hypotheekrapport', namen: namenTekst, regels: ['Opgesteld op ' + vandaag, passeer !== '—' ? 'Passeerdatum ' + passeer : '', woningAdres || ''], adviseurLabel: 'Jouw adviseur' })}
 
 <div class="hero">
   <div class="hero-inner">
