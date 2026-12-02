@@ -1830,9 +1830,10 @@
   }
 
   /* ---------- Site-header (Draagplicht.nl) ----------
-     Niet sticky: schuift mee weg, zodat de eigen sticky navigatiebalk van
-     de tool (top: 0) ongewijzigd blijft werken. */
-  .dp-nav { background: #fdfbf7; border-bottom: 1px solid var(--c-line); }
+     Sticky bovenaan. De eigen sticky navigatiebalk van de tool plakt er
+     direct onder: --dp-nav-h wordt door syncStickyNavHoogte() gezet op de
+     werkelijke hoogte van deze balk. */
+  .dp-nav { position: sticky; top: 0; z-index: 60; background: #fdfbf7; border-bottom: 1px solid var(--c-line); }
   .dp-nav-inner { max-width: 1240px; margin: 0 auto; padding: 8px 28px; min-height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
   .dp-brand { display: inline-flex; align-items: center; gap: 10px; font-family: Georgia, 'Times New Roman', serif; font-size: 18px; font-weight: 600; color: #5e1c2a; text-decoration: none; white-space: nowrap; }
   .dp-brand svg { width: 44px; height: 27px; display: block; }
@@ -1853,7 +1854,7 @@
   /* ---------- Sticky navigatiebalk ---------- */
   .sticky-nav {
     position: sticky;
-    top: 0;
+    top: var(--dp-nav-h, 0px);
     z-index: 50;
     background: var(--c-bg);
     padding-top: 24px;
@@ -13970,7 +13971,12 @@ function renderScenarioBuildingsInto(svg, scenarioKey, sharedMax) {
 function syncStickyNavHoogte() {
   const nav = document.querySelector('.sticky-nav');
   if (!nav) return;
-  document.documentElement.style.setProperty('--sticky-nav-h', nav.offsetHeight + 'px');
+  // De site-header (.dp-nav) plakt boven de sticky-nav; tel zijn hoogte mee
+  // zodat de zijbalk onder beide balken aansluit.
+  const dpNav = document.querySelector('.dp-nav');
+  const dpH = dpNav ? dpNav.offsetHeight : 0;
+  document.documentElement.style.setProperty('--dp-nav-h', dpH + 'px');
+  document.documentElement.style.setProperty('--sticky-nav-h', (nav.offsetHeight + dpH) + 'px');
 }
 window.addEventListener('resize', syncStickyNavHoogte);
 
