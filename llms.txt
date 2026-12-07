@@ -1,0 +1,114 @@
+# Draagplicht.nl
+
+> Draagplicht.nl is van Eric Pothoven. Hij traint hypotheekadviseurs en notarissen in Nederland in de draagplichtovereenkomst, vergoedingsrechten en de eigenwoningregeling (Wet IB 2001), en biedt de online tool Fiscaal Paspoort.
+
+De inhoud is algemene informatie voor financiële professionals en geen persoonlijk fiscaal of juridisch advies.
+
+## Pagina's
+
+- [Homepage](https://draagplicht.nl/): diensten, uitleg over de draagplichtovereenkomst en veelgestelde vragen
+- [Fiscaal Paspoort](https://draagplicht.nl/fiscaal-paspoort/): tool die in 6 stappen het eigenwoningverleden van beide partners in beeld brengt (eigenwoningreserve, overgangsrecht, aflossingsstand) en rapporten en een concept-draagplichtovereenkomst maakt; draait volledig in de browser
+- [Veelgestelde vragen](https://draagplicht.nl/faq/): korte antwoorden over de draagplichtovereenkomst, de trainingen en het Fiscaal Paspoort
+- [Contact](https://draagplicht.nl/contact/): Eric Pothoven, De Esch 12, 7582 BN Losser, 06 48 965 072, Info@draagplicht.nl, KvK 88293696
+
+## Veelgestelde vragen
+
+### De draagplichtovereenkomst
+
+**Wat is een draagplichtovereenkomst?**
+Met een draagplichtovereenkomst wijken partners af van de hoofdregel “schuld volgt eigendom”. Ieder financiert het eigen deel van de woning met eigen leningdelen, zonder vermenging van vermogen, en houdt of krijgt een eigen renteaftrekverleden.
+
+**Wat geldt er als partners niets vastleggen?**
+Bij een gezamenlijke aankoop geldt in beginsel: eigendom 50/50, hoofdelijke aansprakelijkheid voor de volledige hypotheekschuld en een interne draagplicht van 50/50 (art. 6:10 en 6:13 BW). De schuld wordt dan intern geacht gelijk te worden gedragen, ongeacht wie hoeveel eigen vermogen inbrengt.
+
+**Wat is een regresvordering bij ongelijke inbreng?**
+Brengt één partner meer eigen vermogen in terwijl de schuld intern niet afwijkend is vastgelegd, dan lost die partner impliciet een deel van de schuld van de ander af. Daardoor ontstaat een regresvordering op de andere partner, die bij het einde van de relatie kan worden opgeëist.
+
+**Waarom kan een deel van de nieuwe hypotheek niet aftrekbaar zijn?**
+Bij verkoop kan de fiscale overwaarde (relevant voor de eigenwoningregeling en de bijleenregeling) hoger zijn dan de vermogensrechtelijke overwaarde na verrekening van regresvorderingen. Is dat zo, dan kan een deel van de nieuwe hypotheek niet kwalificeren als eigenwoningschuld in box 1, met een beperking van de renteaftrek als gevolg.
+
+**Wat gebeurt er bij een schenking, erfenis of extra aflossing?**
+Met een draagplichtovereenkomst heeft ieder eigen leningdelen. Wie een schenking of erfenis krijgt, kan daarmee aflossen op de eigen schuld. Zonder overeenkomst telt een aflossing voor de helft mee voor het deel van de partner, waardoor er opnieuw onderlinge vorderingen ontstaan.
+
+### Over het Fiscaal Paspoort
+
+**Wat is het Fiscaal Paspoort?**
+Het Fiscaal Paspoort is een online tool voor hypotheekadviseurs. In 6 stappen breng je het eigenwoningverleden van beide partners in beeld: eigenwoningreserve, overgangsrecht en aflossingsstand. De tool draait volledig in de browser.
+
+**Welke documenten maakt de tool?**
+Een inventarisatierapport, een consumentenrapport, een concept-draagplichtovereenkomst en, waar van toepassing, een overeenkomst onderlinge vordering. Daarnaast is er een instructie voor de notaris als pdf.
+
+**Kan ik mijn eigen logo en contactgegevens op het rapport zetten?**
+Ja. Via de knop Adviseursprofiel vul je je logo, naam, kantoor en contactgegevens in. Die komen op een losse voorpagina van het inventarisatierapport en het consumentenrapport. Het profiel kun je als bestand opslaan en later weer uploaden.
+
+**Is de uitkomst van de tool een advies?**
+Nee. De uitkomsten zijn een hulpmiddel voor de adviseur en geen persoonlijk fiscaal of juridisch advies. Controleer ze altijd voordat je ze met een klant deelt.
+
+### Werken met de tool
+
+**Kan ik extra gewone leningdelen toevoegen?**
+Bij stap 6 kun je alleen box 3 leningdelen toevoegen. Een gewoon leningdeel voeg je toe door het te knippen en bij stap 3 of 4 in te voeren.
+
+**Wat doet de knop "Opslaan"?**
+Die slaat alleen de webpagina op. Gebruik "Dossier exporteren" en "Dossier importeren" (een *.json-bestand). Opslaan op de server kan niet, omdat de site openbaar is en dat niet past bij de AVG.
+
+**Waar vind ik de e-learning?**
+Klik rechtsboven op het "i"-icoon en scrol een stukje naar beneden.
+
+**Wordt mijn data ergens naartoe verzonden?**
+Nee. Alle berekeningen gebeuren lokaal in je browser. Er gaat niets naar andere partijen of naar de server. Met de downloadknop sla je het bestand op je eigen computer op.
+
+**Ondersteunt de tool box 3 hypotheken?**
+Voorlopig niet. Een overeenkomst voor box 3 leningdelen moet je handmatig opstellen.
+
+**Kan ik extra casussen bestellen?**
+Ja, dit kan via Bureau DFO: info@dfobv.nl
+
+### Invoer en situaties
+
+**Gehuwd op huwelijkse voorwaarden, woning in de gemeenschap, met een aflossingsvrije lening onder overgangsrecht: kan de tool dit aan?**
+Ja. Voer de BEWS bij beide partijen in voor 50%.
+
+**Bankspaarhypotheek met aflossingsvrij deel, spaarpolis en verhuisregeling: kan dat?**
+Ja, alle drie de opzetten zijn mogelijk. Het saldo overgangsrecht van 1 januari van het voorgaande kalenderjaar geldt. De polis kan worden afgelost op de lening. Dat is fiscaal neutraal, dus daar ontstaat geen overgangsrecht of nieuw recht.
+
+**Wat vul ik in als er extra is afgelost?**
+De individuele aflossingsstand is de huidige openstaande lening gedeeld door twee. Bij een lening van 200K is dat dus 100K per partner. Wat ze extra nodig hebben, wordt een nieuwe lening met 360 maanden looptijd en renteaftrek. De regel van doorlopende 30-jaarsperiodes geldt alleen bij overgangsrecht, niet bij nieuw recht.
+
+**Hoe voer ik een oude hypotheek (bijvoorbeeld 2003 tot 2020) in?**
+Vul bij BEWS het startsaldo van 2003 in en zet het openstaand saldo op 0. De tool plaatst dan een 30-jaarsperiode, rekening houdend met de maanden renteaftrek die al verbruikt zijn. Als er nieuwe leningen worden verstrekt, haalt de tool die periode weer weg.
+
+**Hoe voer ik een verbouwing of investering in die uit de EWR wordt betaald?**
+Voeg de verbouwing toe op het eerste scherm. De totale investering gaat dan omhoog en de tool rekent de rest door.
+
+**Eén partner neemt een deel van de aflossingsstand over (verhuisregeling). Hoe vul ik dat in?**
+Vul het in als aflossingsstand. Vermeld in het adviesrapport dat zij iets te snel aflost vanwege een gunstige meeneemrente.
+
+**Hoe splits ik een leningdeel, bijvoorbeeld bij het overnemen van een rentecontract van de partner?**
+Verdeel de aflossingsstand of het overgangsrecht over beide partners en vul bij beiden een deel in. Een andere mogelijkheid is er niet. Het overnemen van een aflossingsstand van de ene partner door de andere past niet bij het fiscale karakter van de tool. Dat hoort in je adviessoftware. Acceptatieregels van geldverstrekkers zitten bewust niet in de tool.
+
+### Vergoedingsrecht, vorderingen en overeenkomst
+
+**Kosten koper of een overbrugging of familielening voorgeschoten: waar vul ik dat in?**
+Er is geen veld voor vergoedingsrecht. Eigen middelen vul je in bij de persoon die het geld inbrengt, en alleen voor echte eigen inbreng (spaargeld, schenking, ingebrachte EWR). Een overbrugging of familielening is een lening en geen eigen middelen. Is het eigenwoningschuld, voer het dan op als leningdeel.
+
+**Moet de draagplichtovereenkomst aangepast worden als er een vordering of vergoedingsrecht is?**
+Als de vordering wordt vastgelegd en de partners die langzaam wegschenken, is de overeenkomst correct. De vordering dekt het verschil. Jaarlijks aanpassen kost veel tijd en geld.
+
+**Wat als er geen draagplichtovereenkomst is?**
+Dan volgt elk leningdeel de bezitsverhouding. Het fiscale verleden van beide partners gaat dan mengen.
+
+**Er is geen BEWS. Klopt de wettelijke regeling dan?**
+Ja. De tool laat alle berekeningen met een kan-bepaling weg als er geen BEWS is, om rekenfouten te voorkomen. Alle leningdelen volgen dan de bezitsverhouding. Als er nog niets is vastgelegd voor een vordering bij ongelijke inbreng en een 50/50-aankoop, verjaart die vordering na 5 jaar.
+
+### Draagplicht.nl en trainingen
+
+**Voor wie is Draagplicht.nl?**
+Draagplicht.nl is van Eric Pothoven en richt zich op hypotheekadviseurs en notariskantoren: opleidingen en trainingen over de eigenwoningregeling, de bijleenregeling en het overgangsrecht, en begeleiding bij het opstellen van een fiscale financieringsopzet of draagplichtovereenkomst.
+
+**Welke trainingen geeft Eric Pothoven?**
+Klassikale en in-company opleidingen voor hypotheekadviseurs en notarissen, praktijkgerichte trainingen met casuïstiek uit de eigen adviespraktijk, en trainingen voor notariskantoren die draagplichtovereenkomsten combineren met een samenlevingscontract of huwelijkse voorwaarden.
+
+**Kan ik hulp krijgen bij een concrete casus?**
+Ja. Eric Pothoven begeleidt financieel adviseurs bij het opstellen van een fiscale financieringsopzet of draagplichtovereenkomst voor een concrete casus. Mail naar Info@draagplicht.nl of bel 06 48 965 072.
+

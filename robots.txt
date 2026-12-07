@@ -1,0 +1,6 @@
+# Draagplicht.nl — alle zoekmachines en AI-assistenten zijn welkom
+User-agent: *
+Allow: /
+Disallow: /fiscaal-paspoort-3-77/
+
+Sitemap: https://draagplicht.nl/sitemap.xml

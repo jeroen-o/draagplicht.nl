@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Fiscaal Paspoort — 6-stappenplan</title>
-<meta name="description" content="Breng het eigenwoningverleden van beide partners in 6 stappen in beeld: eigenwoningreserve, overgangsrecht en aflossingsstand, tot en met het Fiscaal Paspoort en de draagplichtovereenkomst." />
+<title>Fiscaal Paspoort: eigenwoningverleden in 6 stappen | Draagplicht.nl</title>
+<meta name="description" content="Online tool voor hypotheekadviseurs: breng eigenwoningreserve, overgangsrecht en aflossingsstand van beide partners in 6 stappen in beeld." />
 <link rel="canonical" href="https://draagplicht.nl/fiscaal-paspoort/" />
 <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png" />
@@ -15,17 +15,71 @@
 <meta property="og:site_name" content="Draagplicht.nl" />
 <meta property="og:locale" content="nl_NL" />
 <meta property="og:url" content="https://draagplicht.nl/fiscaal-paspoort/" />
-<meta property="og:title" content="Fiscaal Paspoort — eigenwoningverleden in 6 stappen | Draagplicht.nl" />
-<meta property="og:description" content="Breng het eigenwoningverleden van beide partners in 6 stappen in beeld: eigenwoningreserve, overgangsrecht en aflossingsstand, tot en met het Fiscaal Paspoort en de draagplichtovereenkomst." />
+<meta property="og:title" content="Fiscaal Paspoort: eigenwoningverleden in 6 stappen | Draagplicht.nl" />
+<meta property="og:description" content="Online tool voor hypotheekadviseurs: breng eigenwoningreserve, overgangsrecht en aflossingsstand van beide partners in 6 stappen in beeld." />
 <meta property="og:image" content="https://draagplicht.nl/og-image.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Eric Pothoven bij een bord met een rekenvoorbeeld van Henk en Janna, met de tekst: wie draagt welk deel van de hypotheek?" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Fiscaal Paspoort — eigenwoningverleden in 6 stappen | Draagplicht.nl" />
-<meta name="twitter:description" content="Breng het eigenwoningverleden van beide partners in 6 stappen in beeld: eigenwoningreserve, overgangsrecht en aflossingsstand, tot en met het Fiscaal Paspoort en de draagplichtovereenkomst." />
+<meta name="twitter:title" content="Fiscaal Paspoort: eigenwoningverleden in 6 stappen | Draagplicht.nl" />
+<meta name="twitter:description" content="Online tool voor hypotheekadviseurs: breng eigenwoningreserve, overgangsrecht en aflossingsstand van beide partners in 6 stappen in beeld." />
 <meta name="twitter:image" content="https://draagplicht.nl/og-image.jpg" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://draagplicht.nl/fiscaal-paspoort/#app",
+   "name": "Fiscaal Paspoort",
+   "url": "https://draagplicht.nl/fiscaal-paspoort/",
+   "description": "Online tool voor hypotheekadviseurs: breng eigenwoningreserve, overgangsrecht en aflossingsstand van beide partners in 6 stappen in beeld.",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Web (browser)",
+   "browserRequirements": "Vereist JavaScript",
+   "inLanguage": "nl-NL",
+   "softwareVersion": "3.78",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "Hypotheekadviseurs en notarissen"
+   },
+   "publisher": {
+    "@id": "https://draagplicht.nl/#organisatie"
+   },
+   "creator": {
+    "@id": "https://draagplicht.nl/#eric-pothoven"
+   },
+   "featureList": [
+    "Stappenplan toepassen eigenwoningverleden (Wet IB 2001)",
+    "Eigenwoningreserve en bijleenregeling",
+    "Overgangsrecht bestaande eigenwoningschuld",
+    "Aflossingsstand en 30-jaarstermijn",
+    "Inventarisatierapport en consumentenrapport",
+    "Concept-draagplichtovereenkomst"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://draagplicht.nl/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Fiscaal Paspoort",
+     "item": "https://draagplicht.nl/fiscaal-paspoort/"
+    }
+   ]
+  }
+ ]
+}
+</script>
 <!--
   EWR Stappenplan-tool v3.78 — productie-release (live)
   ----------------------------------------------------
@@ -1842,7 +1896,21 @@
   .dp-links a:hover { color: #2c7d85; }
   .dp-links a[aria-current] { color: #2c7d85; }
   @media (max-width: 640px) { .dp-nav-inner { padding: 6px 14px; min-height: 48px; } .dp-brand { font-size: 15px; } .dp-brand svg { width: 36px; height: 22px; } .dp-links { gap: 14px; font-size: 12.5px; } .dp-links .dp-opt { display: none; } .dp-links a { padding: 12px 2px; } }
-  @media print { .dp-nav { display: none !important; } }
+  @media print { .dp-nav, .dp-over { display: none !important; } }
+  .dp-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  .dp-over { border-top: 1px solid var(--c-line); background: #fdfbf7; }
+  .dp-over-inner { max-width: 1240px; margin: 0 auto; padding: 36px 28px 44px; }
+  .dp-over h2 { font-size: 16px; margin: 0 0 10px; color: var(--c-ink); }
+  .dp-over p { max-width: 780px; margin: 0 0 10px; font-size: 13.5px; line-height: 1.65; color: var(--c-ink-soft); }
+  .dp-over-links { margin-top: 16px !important; font-weight: 600; }
+  .dp-over a { color: #2c7d85; text-decoration: none; }
+  .dp-over a:hover { text-decoration: underline; }
+  /* Lage schermen (telefoon liggend): site-header niet vastzetten, anders
+     blijft er te weinig hoogte over voor de inhoud. */
+  @media (max-height: 520px) { .dp-nav { position: static; } }
+  /* Mobiel: de kleine (i)-knoppen krijgen een groter tikvlak zonder groter te ogen */
+  @media (max-width: 640px) { .info-btn { position: relative; } .info-btn::after { content: ''; position: absolute; inset: -10px; } .dp-brand { padding: 8px 0; } }
+  @media (max-width: 640px) { .dp-over-inner { padding: 28px 14px 36px; } .dp-over-links a { display: inline-block; padding: 8px 0; } }
   /* Hamburgermenu op mobiel */
   .dp-nav-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-10px;padding:0;border:0;background:none;color:#1d2632;cursor:pointer;border-radius:10px;-webkit-tap-highlight-color:transparent}
   .dp-nav-toggle:focus-visible{outline:2px solid #2c7d85;outline-offset:-4px}
@@ -5220,6 +5288,7 @@ Draagplicht.nl</a>
     <div class="dp-links" id="dp-links-menu">
       <a href="../">Home</a>
       <a class="dp-opt" href="./" aria-current="page">Fiscaal Paspoort</a>
+      <a href="../faq/">FAQ</a>
       <a href="../contact/">Contact</a>
     </div>
   </div>
@@ -5238,6 +5307,7 @@ Draagplicht.nl</a>
 </script>
 
 <div class="app">
+  <h1 class="dp-sr">Fiscaal Paspoort: het eigenwoningverleden in 6 stappen</h1>
 
   <!-- ====== Sticky navigatiebalk ====== -->
   <div class="sticky-nav">
@@ -6238,6 +6308,15 @@ Draagplicht.nl</a>
   </div>
 
 </div>
+
+<footer class="dp-over">
+  <div class="dp-over-inner">
+    <h2>Over het Fiscaal Paspoort</h2>
+    <p>Het Fiscaal Paspoort is een online tool van Draagplicht.nl voor hypotheekadviseurs en notarissen. In 6 stappen breng je het eigenwoningverleden van beide partners in beeld volgens de Wet IB 2001: de eigenwoningreserve en bijleenregeling, het overgangsrecht voor de bestaande eigenwoningschuld en de aflossingsstand. Op basis daarvan maakt de tool een inventarisatierapport, een consumentenrapport en een concept-draagplichtovereenkomst.</p>
+    <p>De tool draait volledig in je browser: ingevoerde gegevens worden niet naar een server verstuurd. De uitkomsten zijn een hulpmiddel voor de adviseur en geen persoonlijk fiscaal of juridisch advies; controleer ze altijd voordat je ze met een klant deelt.</p>
+    <p class="dp-over-links"><a href="../">Draagplicht.nl</a> · <a href="../faq/">Veelgestelde vragen</a> · <a href="../contact/">Contact</a></p>
+  </div>
+</footer>
 
 <div class="toast" id="toast"></div>
 
@@ -14015,7 +14094,8 @@ function syncStickyNavHoogte() {
   // De site-header (.dp-nav) plakt boven de sticky-nav; tel zijn hoogte mee
   // zodat de zijbalk onder beide balken aansluit.
   const dpNav = document.querySelector('.dp-nav');
-  const dpH = dpNav ? dpNav.offsetHeight : 0;
+  // Alleen meetellen als hij echt sticky is (op lage schermen is hij static).
+  const dpH = (dpNav && getComputedStyle(dpNav).position === 'sticky') ? dpNav.offsetHeight : 0;
   document.documentElement.style.setProperty('--dp-nav-h', dpH + 'px');
   document.documentElement.style.setProperty('--sticky-nav-h', (nav.offsetHeight + dpH) + 'px');
 }
