@@ -49,14 +49,14 @@ Nee. De uitkomsten zijn een hulpmiddel voor de adviseur en geen persoonlijk fisc
 **Kan ik extra gewone leningdelen toevoegen?**
 Bij stap 6 kun je alleen box 3 leningdelen toevoegen. Een gewoon leningdeel voeg je toe door het te knippen en bij stap 3 of 4 in te voeren.
 
-**Wat doet de knop "Opslaan"?**
-Die slaat alleen de webpagina op. Gebruik "Dossier exporteren" en "Dossier importeren" (een *.json-bestand). Opslaan op de server kan niet, omdat de site openbaar is en dat niet past bij de AVG.
+**Wat doet de knop "Dossier bewaren"?**
+Die bewaart het dossier alleen in deze browser. Gebruik "Exporteren als JSON-bestand" en "Importeren uit JSON-bestand" om een dossier als bestand te bewaren en later weer te openen. Opslaan op de server kan niet, omdat de site openbaar is en dat niet past bij de AVG.
 
 **Waar vind ik de e-learning?**
-Klik rechtsboven op het "i"-icoon en scrol een stukje naar beneden.
+Klik rechtsboven op het "i"-icoon ("Informatie & training") en kies "E-learning".
 
 **Wordt mijn data ergens naartoe verzonden?**
-Nee. Alle berekeningen gebeuren lokaal in je browser. Er gaat niets naar andere partijen of naar de server. Met de downloadknop sla je het bestand op je eigen computer op.
+Nee. Alle berekeningen gebeuren lokaal in je browser. Er gaat niets naar andere partijen of naar de server. Met de knop "Exporteren als JSON-bestand" sla je het dossier op je eigen computer op.
 
 **Ondersteunt de tool box 3 hypotheken?**
 Voorlopig niet. Een overeenkomst voor box 3 leningdelen moet je handmatig opstellen.
