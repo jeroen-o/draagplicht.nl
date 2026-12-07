@@ -8,6 +8,7 @@ De inhoud is algemene informatie voor financiële professionals en geen persoonl
 
 - [Homepage](https://draagplicht.nl/): diensten, uitleg over de draagplichtovereenkomst en veelgestelde vragen
 - [Draagplichtovereenkomst](https://draagplicht.nl/draagplichtovereenkomst/): definitie, hoofdregel schuld volgt eigendom (art. 6:10 en 6:13 BW), regresvorderingen bij ongelijke inbreng, fiscale versus vermogensrechtelijke overwaarde, vergelijking met en zonder overeenkomst en de stappen om er een op te stellen
+- [Specialisten](https://draagplicht.nl/specialisten/): de rol van hypotheekadviseur, (kandidaat-)notaris, belastingadviseur, familierechtadvocaat en mediator bij een draagplichtovereenkomst, en wat de tool en de opleiding per specialist opleveren
 - [Fiscaal Paspoort](https://draagplicht.nl/fiscaal-paspoort/): tool die in 6 stappen het eigenwoningverleden van beide partners in beeld brengt (eigenwoningreserve, overgangsrecht, aflossingsstand) en rapporten en een concept-draagplichtovereenkomst maakt; draait volledig in de browser
 - [Trainingsdata](https://draagplicht.nl/trainingen/): geplande data, locatie en prijs van de workshop Fiscaal Paspoort (DFO Opleidingen) en de NVHP-masterclasses Draagplichtovereenkomst en Inventariseren fiscaal verleden; aanmelden via de aanbieder
 - [Veelgestelde vragen](https://draagplicht.nl/faq/): korte antwoorden over de draagplichtovereenkomst, de trainingen en het Fiscaal Paspoort

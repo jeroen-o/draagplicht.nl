@@ -252,7 +252,7 @@
   .site-nav.open .hb-1{transform:translateY(5px) rotate(45deg)}
   .site-nav.open .hb-2{opacity:0}
   .site-nav.open .hb-3{transform:translateY(-5px) rotate(-45deg)}
-  @media(max-width:900px){
+  @media(max-width:1020px){
     .site-nav-toggle{display:inline-flex}
     .site-nav{position:sticky}
     .site-links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;padding:6px 16px 14px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(26,22,20,.10);font-size:1.05rem}
@@ -385,6 +385,7 @@ Draagplicht.nl</a>
     <div class="site-links" id="site-links-menu">
       <a class="nav-opt" href="./" aria-current="page">Home</a>
       <a class="nav-opt" href="draagplichtovereenkomst/">Draagplichtovereenkomst</a>
+      <a class="nav-opt" href="specialisten/">Specialisten</a>
       <a class="nav-opt" href="trainingen/">Trainingen</a>
       <a class="nav-opt" href="faq/">FAQ</a>
       <a class="nav-opt" href="contact/">Contact</a>
@@ -401,7 +402,7 @@ Draagplicht.nl</a>
   nav.addEventListener('click',function(e){if(e.target.closest('a'))zet(false);});
   document.addEventListener('click',function(e){if(!nav.contains(e.target))zet(false);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){zet(false);btn.focus();}});
-  window.addEventListener('resize',function(){if(window.innerWidth>900)zet(false);});
+  window.addEventListener('resize',function(){if(window.innerWidth>1020)zet(false);});
 })();
 </script>
 
@@ -719,7 +720,7 @@ Draagplicht.nl</a>
   <div class="container">
     <div class="footer-inner">
       <div>&copy; <span id="year"></span> Draagplicht.nl &middot; Eric Pothoven &middot; KvK&nbsp;88293696</div>
-      <div><a href="draagplichtovereenkomst/">Draagplichtovereenkomst</a> &middot; <a href="trainingen/">Trainingen</a> &middot; <a href="fiscaal-paspoort/">Fiscaal Paspoort</a> &middot; <a href="faq/">FAQ</a> &middot; <a href="contact/">Contact</a> &middot; <a href="privacy/">Privacy</a> &middot; <a href="disclaimer/">Disclaimer</a></div>
+      <div><a href="draagplichtovereenkomst/">Draagplichtovereenkomst</a> &middot; <a href="specialisten/">Specialisten</a> &middot; <a href="trainingen/">Trainingen</a> &middot; <a href="fiscaal-paspoort/">Fiscaal Paspoort</a> &middot; <a href="faq/">FAQ</a> &middot; <a href="contact/">Contact</a> &middot; <a href="privacy/">Privacy</a> &middot; <a href="disclaimer/">Disclaimer</a></div>
     </div>
   </div>
 </footer>
