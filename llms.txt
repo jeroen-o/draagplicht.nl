@@ -8,6 +8,7 @@ De inhoud is algemene informatie voor financiële professionals en geen persoonl
 
 - [Homepage](https://draagplicht.nl/): diensten, uitleg over de draagplichtovereenkomst en veelgestelde vragen
 - [Fiscaal Paspoort](https://draagplicht.nl/fiscaal-paspoort/): tool die in 6 stappen het eigenwoningverleden van beide partners in beeld brengt (eigenwoningreserve, overgangsrecht, aflossingsstand) en rapporten en een concept-draagplichtovereenkomst maakt; draait volledig in de browser
+- [Trainingsdata](https://draagplicht.nl/trainingen/): geplande data, locatie en prijs van de workshop Fiscaal Paspoort (DFO Opleidingen) en de NVHP-masterclasses Draagplichtovereenkomst en Inventariseren fiscaal verleden; aanmelden via de aanbieder
 - [Veelgestelde vragen](https://draagplicht.nl/faq/): korte antwoorden over de draagplichtovereenkomst, de trainingen en het Fiscaal Paspoort
 - [Contact](https://draagplicht.nl/contact/): Eric Pothoven, De Esch 12, 7582 BN Losser, 06 48 965 072, Info@draagplicht.nl, KvK 88293696
 - [Privacyverklaring](https://draagplicht.nl/privacy/) en [Disclaimer](https://draagplicht.nl/disclaimer/)
