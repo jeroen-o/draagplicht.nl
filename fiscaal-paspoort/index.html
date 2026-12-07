@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Fiscaal Paspoort — 6-stappenplan</title>
 <meta name="description" content="Breng het eigenwoningverleden van beide partners in 6 stappen in beeld: eigenwoningreserve, overgangsrecht en aflossingsstand, tot en met het Fiscaal Paspoort en de draagplichtovereenkomst." />
-<link rel="canonical" href="https://jeroen-o.github.io/draagplicht.nl/fiscaal-paspoort/" />
+<link rel="canonical" href="https://draagplicht.nl/fiscaal-paspoort/" />
 <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png" />
 <link rel="icon" href="../icon-192.png" sizes="192x192" type="image/png" />
@@ -14,10 +14,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Draagplicht.nl" />
 <meta property="og:locale" content="nl_NL" />
-<meta property="og:url" content="https://jeroen-o.github.io/draagplicht.nl/fiscaal-paspoort/" />
+<meta property="og:url" content="https://draagplicht.nl/fiscaal-paspoort/" />
 <meta property="og:title" content="Fiscaal Paspoort — eigenwoningverleden in 6 stappen | Draagplicht.nl" />
 <meta property="og:description" content="Breng het eigenwoningverleden van beide partners in 6 stappen in beeld: eigenwoningreserve, overgangsrecht en aflossingsstand, tot en met het Fiscaal Paspoort en de draagplichtovereenkomst." />
-<meta property="og:image" content="https://jeroen-o.github.io/draagplicht.nl/og-image.jpg" />
+<meta property="og:image" content="https://draagplicht.nl/og-image.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Fiscaal Paspoort — eigenwoningverleden in 6 stappen | Draagplicht.nl" />
 <meta name="twitter:description" content="Breng het eigenwoningverleden van beide partners in 6 stappen in beeld: eigenwoningreserve, overgangsrecht en aflossingsstand, tot en met het Fiscaal Paspoort en de draagplichtovereenkomst." />
-<meta name="twitter:image" content="https://jeroen-o.github.io/draagplicht.nl/og-image.jpg" />
+<meta name="twitter:image" content="https://draagplicht.nl/og-image.jpg" />
 <!--
   EWR Stappenplan-tool v3.78 — productie-release (live)
   ----------------------------------------------------
@@ -1843,6 +1843,24 @@
   .dp-links a[aria-current] { color: #2c7d85; }
   @media (max-width: 640px) { .dp-nav-inner { padding: 6px 14px; min-height: 48px; } .dp-brand { font-size: 15px; } .dp-brand svg { width: 36px; height: 22px; } .dp-links { gap: 14px; font-size: 12.5px; } .dp-links .dp-opt { display: none; } .dp-links a { padding: 12px 2px; } }
   @media print { .dp-nav { display: none !important; } }
+  /* Hamburgermenu op mobiel */
+  .dp-nav-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-10px;padding:0;border:0;background:none;color:#1d2632;cursor:pointer;border-radius:10px;-webkit-tap-highlight-color:transparent}
+  .dp-nav-toggle:focus-visible{outline:2px solid #2c7d85;outline-offset:-4px}
+  .dp-nav-toggle line{transition:transform .2s ease,opacity .2s ease;transform-origin:12px 12px}
+  .dp-nav.open .hb-1{transform:translateY(5px) rotate(45deg)}
+  .dp-nav.open .hb-2{opacity:0}
+  .dp-nav.open .hb-3{transform:translateY(-5px) rotate(-45deg)}
+  @media(max-width:640px){
+    .dp-nav-toggle{display:inline-flex}
+    .dp-nav{position:sticky}
+    .dp-links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;padding:6px 16px 14px;background:#fdfbf7;border-bottom:1px solid #e5e7eb;box-shadow:0 14px 24px rgba(26,22,20,.10);font-size:1.05rem}
+    .dp-nav.open .dp-links{display:flex}
+    .dp-links a,.dp-links a.nav-opt,.dp-links a.dp-opt{display:block;padding:14px 4px;border-top:1px solid #e5e7eb;background:none;color:#1d2632;border-radius:0;font-size:inherit}
+    .dp-links a:first-child{border-top:0}
+    .dp-links a[aria-current]{color:#2c7d85}
+    .dp-links a.nav-tool{margin-top:10px;border-top:0;background:var(--wine-500,#6e2030);color:#fff;text-align:center;border-radius:999px;padding:13px 18px}
+  }
+  @media(prefers-reduced-motion:reduce){.dp-nav-toggle line{transition:none}}
 
   /* ---------- App-shell ---------- */
   .app {
@@ -5196,13 +5214,28 @@
   <div class="dp-nav-inner">
     <a class="dp-brand" href="../"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1276 790"><clipPath id="dpm"><path d="M200 0H1276V675A115 115 0 0 1 1161 790H0V200A200 200 0 0 1 200 0Z"/></clipPath><g clip-path="url(#dpm)"><rect width="1276" height="790" fill="#35838f"/><path d="M0 720L403 267 823 502 1276 50V790H0Z" fill="#5b1a22"/><polyline points="-40,765 403,267 823,502 1316,10" fill="none" stroke="#fff" stroke-width="80" stroke-linejoin="round"/><circle cx="403" cy="267" r="112" fill="#fff"/><circle cx="823" cy="502" r="112" fill="#fff"/></g></svg>
 Draagplicht.nl</a>
-    <div class="dp-links">
+    <button type="button" class="dp-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="dp-links-menu">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line class="hb-1" x1="4" y1="7" x2="20" y2="7"/><line class="hb-2" x1="4" y1="12" x2="20" y2="12"/><line class="hb-3" x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <div class="dp-links" id="dp-links-menu">
       <a href="../">Home</a>
       <a class="dp-opt" href="./" aria-current="page">Fiscaal Paspoort</a>
       <a href="../contact/">Contact</a>
     </div>
   </div>
 </nav>
+<script>
+(function(){
+  var nav=document.querySelector('.dp-nav'),btn=nav&&nav.querySelector('.dp-nav-toggle');
+  if(!btn)return;
+  function zet(open){nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');btn.setAttribute('aria-label',open?'Menu sluiten':'Menu');}
+  btn.addEventListener('click',function(e){e.stopPropagation();zet(!nav.classList.contains('open'));});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))zet(false);});
+  document.addEventListener('click',function(e){if(!nav.contains(e.target))zet(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){zet(false);btn.focus();}});
+  window.addEventListener('resize',function(){if(window.innerWidth>640)zet(false);});
+})();
+</script>
 
 <div class="app">
 
