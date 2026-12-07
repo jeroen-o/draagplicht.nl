@@ -1908,6 +1908,7 @@
   /* Lage schermen (telefoon liggend): site-header niet vastzetten, anders
      blijft er te weinig hoogte over voor de inhoud. */
   @media (max-height: 520px) { .dp-nav { position: static; } }
+  @media screen and (max-width: 370px) { .brand-text { display: none; } }
   /* Mobiel: de kleine (i)-knoppen krijgen een groter tikvlak zonder groter te ogen */
   @media (max-width: 640px) { .info-btn { position: relative; } .info-btn::after { content: ''; position: absolute; inset: -10px; } .dp-brand { padding: 8px 0; } }
   @media (max-width: 640px) { .dp-over-inner { padding: 28px 14px 36px; } .dp-over-links a { display: inline-block; padding: 8px 0; } }
@@ -5237,9 +5238,10 @@
   /* ----- Kleine telefoon (≤ 400px) ----- */
   @media screen and (max-width: 400px) {
     .app { padding: 0 8px 48px; }
-    /* Zeven header-knoppen passen niet naast de naam: naam verbergen (de
-       site-header erboven toont Draagplicht.nl al). */
-    .brand-text { display: none; }
+    /* Zeven header-knoppen passen op de smalste schermen niet naast de
+       naam: daar de naam verbergen (de site-header erboven toont
+       Draagplicht.nl al). */
+    .brand-text span { display: none; }
     .stepper { padding: 4px; }
     .step-pill { padding: 7px 2px; }
     .step-pill.active .step-label { max-width: 56px; font-size: 10px; }
@@ -5315,16 +5317,6 @@ Draagplicht.nl</a>
   <!-- ====== Header ====== -->
   <header class="app-header">
     <div class="brand">
-      <div class="brand-mark" aria-label="Logo">
-        <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
-          <path d="M0 0 H36 V20 L0 12 Z" fill="#2c7d85"/>
-          <path d="M0 12 L36 20 V36 H0 Z" fill="#861538"/>
-          <polyline points="5,22 12,16 19,21 26,13 32,18"
-                    fill="none" stroke="#ffffff" stroke-width="1.6"
-                    stroke-linejoin="round" stroke-linecap="round"/>
-          <circle cx="19" cy="21" r="1.6" fill="#ffffff"/>
-        </svg>
-      </div>
       <div class="brand-text">
         <strong>Fiscaal Paspoort</strong>
         <span>Stappenplan — Wet IB 2001</span>
