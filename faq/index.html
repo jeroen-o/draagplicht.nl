@@ -406,6 +406,20 @@
   .faq-note{font-size:.88rem;margin-top:36px;max-width:720px}
   /* Mobiel: ruimere tikvlakken */
   @media(max-width:640px){footer a{display:inline-block;padding:11px 2px}.site-brand{padding:8px 0}.lede .inline{display:inline-block;padding:6px 0}}
+  /* Deelknoppen */
+  .deel{background:#faf6f0;border-top:1px solid rgba(26,22,20,.12);padding:26px 0;position:relative;z-index:1}
+  .deel-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap}
+  .deel-kop{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;font-weight:600;color:#1a1614;margin:0}
+  .deel-knoppen{display:flex;flex-wrap:wrap;gap:10px}
+  .deel-knoppen a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:9px 18px;border-radius:999px;background:#fff;border:1px solid rgba(26,22,20,.16);color:#1a1614;font:600 .92rem/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;text-decoration:none;transition:background .2s ease,color .2s ease,border-color .2s ease}
+  .deel-knoppen a:hover,.deel-knoppen a:focus-visible{color:#fff;border-color:transparent}
+  .deel-knoppen a.d-li:hover,.deel-knoppen a.d-li:focus-visible{background:#0a66c2}
+  .deel-knoppen a.d-wa:hover,.deel-knoppen a.d-wa:focus-visible{background:#128c7e}
+  .deel-knoppen a.d-fb:hover,.deel-knoppen a.d-fb:focus-visible{background:#1877f2}
+  .deel-knoppen svg{flex:none}
+  @media(max-width:640px){.deel-in{padding:0 20px}.deel-knoppen{width:100%}.deel-knoppen a{flex:1 1 auto;justify-content:center;padding:9px 12px}}
+  @media print{.deel{display:none}}
+  .deel-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -654,6 +668,17 @@ Draagplicht.nl</a>
     </div>
   </div>
 </main>
+
+<aside class="deel" aria-labelledby="deel-kop">
+  <div class="deel-in">
+    <p class="deel-kop" id="deel-kop">Deel deze pagina</p>
+    <div class="deel-knoppen">
+      <a class="d-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdraagplicht.nl%2Ffaq%2F" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6.500 9.500h-3V20h3zM5 4.200a1.800 1.800 0 1 0 0 3.600 1.800 1.800 0 0 0 0-3.600zM20.500 20v-5.800c0-3-1.600-4.900-4.200-4.900-1.400 0-2.400.7-2.900 1.500V9.500h-3V20h3v-5.600c0-1.400.8-2.300 2-2.300s2 .9 2 2.300V20z"/></svg>LinkedIn<span class="deel-sr"> (opent in nieuw venster)</span></a>
+      <a class="d-wa" href="https://wa.me/?text=29%20vragen%20over%20draagplicht%2C%20kort%20beantwoord%20https%3A%2F%2Fdraagplicht.nl%2Ffaq%2F" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 20l1.300-4.200A8 8 0 1 1 8.300 18.800z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M9.300 8.200c0 3.300 2.700 6 6 6l1.100-1.600-2-1.100-.9.900c-.9-.4-1.600-1.100-2-2l.9-.9-1.100-2z" fill="currentColor"/></svg>WhatsApp<span class="deel-sr"> (opent in nieuw venster)</span></a>
+      <a class="d-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdraagplicht.nl%2Ffaq%2F" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.500 21v-7.500H16l.4-3h-2.900V8.600c0-.9.300-1.500 1.600-1.500h1.500V4.400c-.3 0-1.200-.1-2.200-.1-2.200 0-3.700 1.300-3.700 3.800v2.400H8.200v3h2.500V21z"/></svg>Facebook<span class="deel-sr"> (opent in nieuw venster)</span></a>
+    </div>
+  </div>
+</aside>
 
 <footer>
   <div class="container">
