@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Deelmateriaal voor LinkedIn en WhatsApp | Draagplicht.nl</title>
-<meta name="description" content="Alle LinkedIn-afbeeldingen, deelteksten en WhatsApp-deelkaarten van Draagplicht.nl op één pagina: downloaden, kopiëren en delen." />
+<title>Deelmateriaal: afbeeldingen, teksten en flyers | Draagplicht.nl</title>
+<meta name="description" content="Al het deelmateriaal van Draagplicht.nl op één pagina: LinkedIn-afbeeldingen en teksten, WhatsApp-kaarten, carrousel, flyers, checklist en sjablonen." />
 <link rel="canonical" href="https://draagplicht.nl/deelmateriaal/" />
 <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png" />
@@ -16,7 +16,7 @@
 <meta property="og:locale" content="nl_NL" />
 <meta property="og:url" content="https://draagplicht.nl/deelmateriaal/" />
 <meta property="og:title" content="Deelmateriaal van Draagplicht.nl: afbeeldingen en teksten voor LinkedIn en WhatsApp" />
-<meta property="og:description" content="Alle LinkedIn-afbeeldingen, deelteksten en WhatsApp-deelkaarten van Draagplicht.nl op één pagina: downloaden, kopiëren en delen." />
+<meta property="og:description" content="Al het deelmateriaal van Draagplicht.nl op één pagina: LinkedIn-afbeeldingen en teksten, WhatsApp-kaarten, carrousel, flyers, checklist en sjablonen." />
 <meta property="og:image" content="https://draagplicht.nl/og-image.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="Deelkaart Draagplicht.nl met foto van Eric Pothoven bij een rekenvoorbeeld." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Deelmateriaal van Draagplicht.nl: afbeeldingen en teksten voor LinkedIn en WhatsApp" />
-<meta name="twitter:description" content="Alle LinkedIn-afbeeldingen, deelteksten en WhatsApp-deelkaarten van Draagplicht.nl op één pagina: downloaden, kopiëren en delen." />
+<meta name="twitter:description" content="Al het deelmateriaal van Draagplicht.nl op één pagina: LinkedIn-afbeeldingen en teksten, WhatsApp-kaarten, carrousel, flyers, checklist en sjablonen." />
 <meta name="twitter:image" content="https://draagplicht.nl/og-image.jpg" />
 <meta name="twitter:image:alt" content="Deelkaart Draagplicht.nl met foto van Eric Pothoven bij een rekenvoorbeeld." />
 <script type="application/ld+json">
@@ -35,8 +35,8 @@
    "@type": "CollectionPage",
    "@id": "https://draagplicht.nl/deelmateriaal/",
    "url": "https://draagplicht.nl/deelmateriaal/",
-   "name": "Deelmateriaal voor LinkedIn en WhatsApp | Draagplicht.nl",
-   "description": "Alle LinkedIn-afbeeldingen, deelteksten en WhatsApp-deelkaarten van Draagplicht.nl op één pagina: downloaden, kopiëren en delen.",
+   "name": "Deelmateriaal: afbeeldingen, teksten en flyers | Draagplicht.nl",
+   "description": "Al het deelmateriaal van Draagplicht.nl op één pagina: LinkedIn-afbeeldingen en teksten, WhatsApp-kaarten, carrousel, flyers, checklist en sjablonen.",
    "inLanguage": "nl-NL",
    "isPartOf": {
     "@id": "https://draagplicht.nl/#website"
@@ -201,7 +201,14 @@
   .dm-act .btn{font-size:.92rem;padding:10px 16px;cursor:pointer}
   .btn-wa{background:#128c7e;color:#fff;border:1px solid #128c7e}
   .btn-wa:hover,.btn-wa:focus-visible{background:#0e6f64}
-  @media(max-width:760px){.dm-grid{grid-template-columns:minmax(0,1fr)}.dm-img.staand{max-width:340px}.dm-act .btn{flex:1 1 auto;text-align:center;justify-content:center}}
+  .tag.wn{background:#6e2030}
+  .dm-p{margin:0;font-size:.95rem;line-height:1.55;color:#4a423e}
+  .dm-kaarten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  .dm-reeks{display:grid;gap:22px}
+  .dm-rij{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;align-items:start}
+  .dm-sig{background:#fff;border:1px dashed rgba(26,22,20,.3);border-radius:10px;padding:16px;margin-bottom:12px;overflow-x:auto}
+  .dm-kaarten .dm-img{margin-bottom:12px}
+  @media(max-width:760px){.dm-kaarten,.dm-rij{grid-template-columns:minmax(0,1fr)}.dm-grid{grid-template-columns:minmax(0,1fr)}.dm-img.staand{max-width:340px}.dm-act .btn{flex:1 1 auto;text-align:center;justify-content:center}}
 </style>
 </head>
 <body>
@@ -242,9 +249,9 @@ Draagplicht.nl</a>
 <main>
   <div class="container wrap">
     <span class="eyebrow">Deelmateriaal</span>
-    <h1>Alles om Draagplicht.nl te delen op LinkedIn en WhatsApp</h1>
-    <p class="lede">Per pagina een staande LinkedIn-afbeelding met deeltekst en een deelkaart met kort bericht voor WhatsApp. Downloaden, kopiëren en plaatsen.</p>
-    <nav class="dm-toc" aria-label="Onderwerpen"><a href="#homepage">Homepage</a><a href="#draagplichtovereenkomst">Draagplichtovereenkomst</a><a href="#fiscaal-paspoort">Fiscaal Paspoort</a><a href="#specialisten">Specialisten</a><a href="#trainingen">Trainingen</a><a href="#faq">Veelgestelde vragen</a><a href="#contact">Contact</a></nav>
+    <h1>Alles om Draagplicht.nl te delen en te gebruiken</h1>
+    <p class="lede">Per pagina een LinkedIn-afbeelding met deeltekst en een deelkaart voor WhatsApp. Daaronder: een carrousel, een casusreeks, flyers, een checklist, videoscripts, een presentatiesjabloon, een handtekening, een banner en een nieuwsbriefsjabloon.</p>
+    <nav class="dm-toc" aria-label="Onderwerpen"><a href="#homepage">Homepage</a><a href="#draagplichtovereenkomst">Draagplichtovereenkomst</a><a href="#fiscaal-paspoort">Fiscaal Paspoort</a><a href="#specialisten">Specialisten</a><a href="#trainingen">Trainingen</a><a href="#faq">Veelgestelde vragen</a><a href="#contact">Contact</a><a href="#carrousel">Carrousel</a><a href="#casusreeks">Casusreeks</a><a href="#documenten">Flyers en checklist</a><a href="#video">Video en presentatie</a><a href="#eric">Handtekening en banner</a><a href="#nieuwsbrief">Nieuwsbrief</a><a href="#ervaringen">Ervaringen</a></nav>
     <p class="dm-uitleg"><strong>Zo gebruik je het.</strong> LinkedIn: download de afbeelding, upload die bij een nieuw bericht en plak de deeltekst erbij. WhatsApp: verstuur het korte bericht; WhatsApp toont de deelkaart dan vanzelf bij de link. De teksten bevatten fiscale uitspraken in verkorte vorm: lees ze na en pas ze aan je eigen situatie aan voordat je ze plaatst. Ze zijn geen advies.</p>
 <section class="dm" id="homepage" aria-labelledby="h-homepage">
 <h2 id="h-homepage">Homepage</h2>
@@ -544,6 +551,148 @@ https://draagplicht.nl/contact/
 </div>
 </section>
 
+<section class="dm" id="carrousel" aria-labelledby="h-carr"><h2 id="h-carr">LinkedIn-carrousel</h2>
+<p class="dm-url">Acht dia’s over de draagplichtovereenkomst. Upload de pdf op LinkedIn als document bij een bericht.</p>
+<div class="dm-grid">
+<div class="dm-blok"><h3><span class="tag li">LinkedIn</span> Carrousel, pdf 8 dia’s</h3><a class="dm-img staand" href="../assets/deel/carrousel-draagplichtovereenkomst.pdf" target="_blank" rel="noopener"><img src="../assets/deel/carrousel-voorblad.jpg" width="1080" height="1350" loading="lazy" alt="Voorblad van de carrousel: wie draagt welk deel van de hypotheek?" /></a><p class="dm-act"><a class="btn btn-primary" href="../assets/deel/carrousel-draagplichtovereenkomst.pdf" download="draagplicht-carrousel.pdf">Download pdf</a></p></div>
+<div class="dm-blok"><h3><span class="tag li">LinkedIn</span> Deeltekst</h3><textarea class="dm-tekst" id="t-carr" readonly rows="14" aria-label="Deeltekst carrousel">Twee partners kopen samen een woning. De een legt meer eigen geld in dan de ander.
+
+Wie draagt dan welk deel van de hypotheek?
+
+In deze carrousel staat het in 8 dia&#x27;s:
+→ de hoofdregel als partners niets vastleggen
+→ waar het wringt: de regresvordering en twee fiscale verledens door elkaar
+→ wat een draagplichtovereenkomst regelt
+→ de signalen om het ter sprake te brengen
+→ opstellen in 5 stappen
+
+Bewaar hem voor je volgende dossier met een ongelijke inbreng.
+
+De volledige uitleg: https://draagplicht.nl/draagplichtovereenkomst/
+
+#draagplichtovereenkomst #hypotheekadvies #eigenwoningregeling #notariaat</textarea><p class="dm-act"><button type="button" class="btn btn-primary" data-kopieer="t-carr">Kopieer tekst</button></p></div>
+</div></section>
+<section class="dm" id="casusreeks" aria-labelledby="h-cas"><h2 id="h-cas">Casusreeks Henk &amp; Janna</h2>
+<p class="dm-url">Vijf LinkedIn-berichten met afbeelding, bijvoorbeeld één per week. Het is een fictief voorbeeld zonder bedragen.</p>
+<div class="dm-reeks"><div class="dm-blok"><h3><span class="tag li">Deel 1/5</span> De casus</h3><div class="dm-rij"><a class="dm-img staand" href="../assets/deel/casus-henk-janna-1.jpg" target="_blank" rel="noopener"><img src="../assets/deel/casus-henk-janna-1.jpg" width="1080" height="1350" loading="lazy" alt="Casus Henk en Janna, deel 1: De casus." /></a><div><textarea class="dm-tekst" id="t-cas1" readonly rows="11" aria-label="Deeltekst casus deel 1">Casus Henk &amp; Janna, deel 1 van 5.
+
+Henk en Janna gaan samen een woning kopen. Een fictief voorbeeld, maar je herkent het vast.
+
+Henk had al een koopwoning. Hij neemt overwaarde mee en heeft een aflossingsvrije lening van vóór 2013.
+Janna kocht later. Zij heeft een annuïteitenlening waarvan al jaren zijn verstreken.
+Samen kopen ze 50/50, en Henk brengt meer eigen geld in.
+
+Twee verledens, één nieuwe hypotheek.
+
+Wat is het eerste wat jij zou uitvragen?
+
+De komende weken: wat er gebeurt als ze niets vastleggen, wat ieder fiscaal meeneemt, en hoe je het vastlegt.
+
+https://draagplicht.nl/draagplichtovereenkomst/
+
+#draagplichtovereenkomst #hypotheekadvies #eigenwoningregeling</textarea><p class="dm-act"><button type="button" class="btn btn-primary" data-kopieer="t-cas1">Kopieer tekst</button> <a class="btn btn-ghost" href="../assets/deel/casus-henk-janna-1.jpg" download="draagplicht-casus-1.jpg">Download afbeelding</a></p></div></div></div><div class="dm-blok"><h3><span class="tag li">Deel 2/5</span> Niets vastleggen</h3><div class="dm-rij"><a class="dm-img staand" href="../assets/deel/casus-henk-janna-2.jpg" target="_blank" rel="noopener"><img src="../assets/deel/casus-henk-janna-2.jpg" width="1080" height="1350" loading="lazy" alt="Casus Henk en Janna, deel 2: Niets vastleggen." /></a><div><textarea class="dm-tekst" id="t-cas2" readonly rows="11" aria-label="Deeltekst casus deel 2">Casus Henk &amp; Janna, deel 2 van 5.
+
+Stel dat Henk en Janna niets afspreken.
+
+Dan geldt de hoofdregel: eigendom 50/50 en een interne draagplicht van 50/50. Ongeacht wie hoeveel inbrengt.
+
+Henk legt meer eigen geld in. Daarmee lost hij impliciet een deel van Janna&#x27;s schuld af, en krijgt hij een regresvordering op haar.
+
+Zolang het goed gaat, merkt niemand daar iets van. Bij het einde van de relatie kan die vordering worden opgeëist.
+
+Bespreek jij dit bij elke aankoop met een ongelijke inbreng?
+
+https://draagplicht.nl/draagplichtovereenkomst/
+
+#draagplichtovereenkomst #hypotheekadvies #regresvordering</textarea><p class="dm-act"><button type="button" class="btn btn-primary" data-kopieer="t-cas2">Kopieer tekst</button> <a class="btn btn-ghost" href="../assets/deel/casus-henk-janna-2.jpg" download="draagplicht-casus-2.jpg">Download afbeelding</a></p></div></div></div><div class="dm-blok"><h3><span class="tag li">Deel 3/5</span> Het fiscale verleden</h3><div class="dm-rij"><a class="dm-img staand" href="../assets/deel/casus-henk-janna-3.jpg" target="_blank" rel="noopener"><img src="../assets/deel/casus-henk-janna-3.jpg" width="1080" height="1350" loading="lazy" alt="Casus Henk en Janna, deel 3: Het fiscale verleden." /></a><div><textarea class="dm-tekst" id="t-cas3" readonly rows="11" aria-label="Deeltekst casus deel 3">Casus Henk &amp; Janna, deel 3 van 5.
+
+Henk en Janna nemen allebei een fiscaal verleden mee.
+
+Henk: een eigenwoningreserve en een lening onder het overgangsrecht.
+Janna: een aflossingsstand en een lopende termijn.
+
+Zonder afspraak volgt elk leningdeel de bezitsverhouding. Dan lopen die twee verledens door elkaar.
+
+Met een draagplichtovereenkomst krijgt ieder eigen leningdelen en houdt of krijgt ieder het eigen renteaftrekverleden.
+
+De inventarisatie per persoon is de basis. Het Fiscaal Paspoort zet die in 6 stappen op een rij.
+
+https://draagplicht.nl/wat-is-het-fiscaal-paspoort/
+
+#fiscaalpaspoort #hypotheekadvies #eigenwoningregeling</textarea><p class="dm-act"><button type="button" class="btn btn-primary" data-kopieer="t-cas3">Kopieer tekst</button> <a class="btn btn-ghost" href="../assets/deel/casus-henk-janna-3.jpg" download="draagplicht-casus-3.jpg">Download afbeelding</a></p></div></div></div><div class="dm-blok"><h3><span class="tag li">Deel 4/5</span> Vijf jaar later</h3><div class="dm-rij"><a class="dm-img staand" href="../assets/deel/casus-henk-janna-4.jpg" target="_blank" rel="noopener"><img src="../assets/deel/casus-henk-janna-4.jpg" width="1080" height="1350" loading="lazy" alt="Casus Henk en Janna, deel 4: Vijf jaar later." /></a><div><textarea class="dm-tekst" id="t-cas4" readonly rows="11" aria-label="Deeltekst casus deel 4">Casus Henk &amp; Janna, deel 4 van 5.
+
+Vijf jaar later krijgt Janna een schenking. Ze wil ermee aflossen.
+
+Op welk deel landt die aflossing?
+
+Met een draagplichtovereenkomst: op haar eigen schulddeel.
+Zonder: de helft telt mee voor het deel van Henk. En dan ontstaan er opnieuw onderlinge vorderingen.
+
+Het is een vraag om al bij de aankoop te stellen: verwacht een van jullie later eigen geld?
+
+https://draagplicht.nl/draagplichtovereenkomst/
+
+#draagplichtovereenkomst #hypotheekadvies #schenking</textarea><p class="dm-act"><button type="button" class="btn btn-primary" data-kopieer="t-cas4">Kopieer tekst</button> <a class="btn btn-ghost" href="../assets/deel/casus-henk-janna-4.jpg" download="draagplicht-casus-4.jpg">Download afbeelding</a></p></div></div></div><div class="dm-blok"><h3><span class="tag li">Deel 5/5</span> Vastleggen</h3><div class="dm-rij"><a class="dm-img staand" href="../assets/deel/casus-henk-janna-5.jpg" target="_blank" rel="noopener"><img src="../assets/deel/casus-henk-janna-5.jpg" width="1080" height="1350" loading="lazy" alt="Casus Henk en Janna, deel 5: Vastleggen." /></a><div><textarea class="dm-tekst" id="t-cas5" readonly rows="11" aria-label="Deeltekst casus deel 5">Casus Henk &amp; Janna, deel 5 van 5.
+
+Henk en Janna kiezen voor een draagplichtovereenkomst. Wie doet dan wat?
+
+De adviseur inventariseert, rekent de scenario&#x27;s door en levert de stukken aan.
+De notaris zorgt dat de overeenkomst en de akten op elkaar aansluiten.
+
+Het loopt goed als beiden met dezelfde cijfers werken.
+
+En nog één ding om de klant mee te geven: tegenover de geldverstrekker blijven ze allebei aansprakelijk voor de hele schuld. De overeenkomst regelt hun onderlinge verhouding.
+
+Wie doet wat, per specialist:
+https://draagplicht.nl/specialisten/
+
+#draagplichtovereenkomst #hypotheekadvies #notariaat</textarea><p class="dm-act"><button type="button" class="btn btn-primary" data-kopieer="t-cas5">Kopieer tekst</button> <a class="btn btn-ghost" href="../assets/deel/casus-henk-janna-5.jpg" download="draagplicht-casus-5.jpg">Download afbeelding</a></p></div></div></div></div></section>
+<section class="dm" id="documenten" aria-labelledby="h-doc"><h2 id="h-doc">Flyers, checklist en one-pager</h2>
+<p class="dm-url">Printbare A4’s. Open het document en kies “Print of bewaar als pdf”.</p>
+<div class="dm-kaarten">
+<div class="dm-blok"><h3><span class="tag wa">Klant</span> Klantflyer</h3><p class="dm-p">“Samen een huis kopen: wie draagt welk deel van de hypotheek?” In gewone taal, met ruimte voor het logo en de gegevens van de adviseur.</p><p class="dm-act"><a class="btn btn-primary" href="klantflyer/">Open klantflyer</a></p></div>
+<div class="dm-blok"><h3><span class="tag li">Adviseur</span> Checklist inventarisatie</h3><p class="dm-p">Eén pagina met de vragen en stukken voor het eigenwoningverleden van beide partners, in de volgorde van het Fiscaal Paspoort.</p><p class="dm-act"><a class="btn btn-primary" href="checklist/">Open checklist</a></p></div>
+<div class="dm-blok"><h3><span class="tag wn">Notaris</span> One-pager voor de notaris</h3><p class="dm-p">Wat de adviseur aanlevert en waar de aansluiting met de akten zit. Om mee te sturen naar een notariskantoor.</p><p class="dm-act"><a class="btn btn-primary" href="notaris/">Open one-pager</a></p></div>
+<div class="dm-blok"><h3><span class="tag wn">Kantoor</span> Flyer incompany training</h3><p class="dm-p">Modules, opzet van het dagdeel en praktische informatie. Prijs op aanvraag.</p><p class="dm-act"><a class="btn btn-primary" href="incompany/">Open flyer</a></p></div>
+</div></section>
+<section class="dm" id="video" aria-labelledby="h-vid"><h2 id="h-vid">Video en presentatie</h2>
+<div class="dm-kaarten">
+<div class="dm-blok"><h3><span class="tag li">Video</span> Zes videoscripts</h3><p class="dm-p">Uitgeschreven scripts voor korte video’s bij het bord: één vraag per video, 60 tot 90 seconden, met opnametips. De video’s zelf moeten nog worden opgenomen.</p><p class="dm-act"><a class="btn btn-primary" href="videoscripts/">Open videoscripts</a></p></div>
+<div class="dm-blok"><h3><span class="tag wn">Training</span> Presentatiesjabloon</h3><p class="dm-p">Zeven dia’s in huisstijl (16:9): titel, programma, theorie, vergelijking, casus, kernzin en afsluiting. Tekst aanpassen in de browser en bewaren als pdf.</p><p class="dm-act"><a class="btn btn-primary" href="presentatie/">Open sjabloon</a></p></div>
+</div></section>
+<section class="dm" id="eric" aria-labelledby="h-eric"><h2 id="h-eric">E-mailhandtekening en LinkedIn-banner</h2>
+<div class="dm-kaarten">
+<div class="dm-blok"><h3><span class="tag wn">E-mail</span> Handtekening</h3><div class="dm-sig" id="sig"><table cellpadding="0" cellspacing="0" style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.45;color:#1a1614"><tr>
+<td style="padding-right:14px;border-right:3px solid #5b1a22;vertical-align:top"><img src="https://draagplicht.nl/icon-192.png" width="64" height="64" alt="Draagplicht.nl" style="display:block;border:0"></td>
+<td style="padding-left:14px;vertical-align:top"><strong style="font-family:Georgia,serif;font-size:17px;color:#5b1a22">Eric Pothoven</strong><br>Draagplicht.nl · opleiding en Fiscaal Paspoort<br><a href="tel:+31648965072" style="color:#1a1614;text-decoration:none">06 48 965 072</a> · <a href="mailto:Info@draagplicht.nl" style="color:#266b71">Info@draagplicht.nl</a><br><a href="https://draagplicht.nl/" style="color:#266b71;font-weight:bold">draagplicht.nl</a> · <a href="https://draagplicht.nl/trainingen/" style="color:#266b71">trainingsdata</a></td>
+</tr></table></div><p class="dm-p">Kopieer de handtekening en plak hem in de instellingen van je mailprogramma (Outlook, Gmail, Apple Mail).</p><p class="dm-act"><button type="button" class="btn btn-primary" data-kopieer-opmaak="sig">Kopieer handtekening</button></p></div>
+<div class="dm-blok"><h3><span class="tag li">LinkedIn</span> Profielbanner 1584 × 396</h3><a class="dm-img" href="../assets/deel/linkedin-banner-1584x396.png" target="_blank" rel="noopener"><img src="../assets/deel/linkedin-banner-1584x396.png" width="1584" height="396" loading="lazy" alt="LinkedIn-banner: de fiscale spelregels van de eigen woning, zonder grijze gebieden." /></a><p class="dm-p">De linkerkant is leeg gelaten, omdat de profielfoto daar overheen valt.</p><p class="dm-act"><a class="btn btn-primary" href="../assets/deel/linkedin-banner-1584x396.png" download="draagplicht-linkedin-banner.png">Download banner</a></p></div>
+</div></section>
+<section class="dm" id="nieuwsbrief" aria-labelledby="h-nb"><h2 id="h-nb">Nieuwsbrief</h2>
+<div class="dm-kaarten">
+<div class="dm-blok"><h3><span class="tag wn">E-mail</span> Nieuwsbriefsjabloon</h3><p class="dm-p">E-mailsjabloon in huisstijl met vaste rubrieken: casus van de maand, trainingsdata en nieuw in het Fiscaal Paspoort. De tekst tussen [haken] vul je per editie in. Versturen gaat via een eigen mailprogramma of mailprovider; die is hier niet aan gekoppeld.</p><p class="dm-act"><a class="btn btn-primary" href="../assets/deel/nieuwsbrief-sjabloon.html" target="_blank" rel="noopener">Bekijk sjabloon</a> <a class="btn btn-ghost" href="../assets/deel/nieuwsbrief-sjabloon.html" download="draagplicht-nieuwsbrief-sjabloon.html">Download html</a></p></div>
+</div></section>
+<section class="dm" id="ervaringen" aria-labelledby="h-erv"><h2 id="h-erv">Ervaringen van deelnemers</h2>
+<p class="dm-url">Er staan nog geen ervaringen op de site. Met deze mail vraag je deelnemers om een korte reactie, met toestemming voor plaatsing.</p>
+<div class="dm-kaarten"><div class="dm-blok breed"><h3><span class="tag wn">E-mail</span> Uitvraag aan deelnemers</h3><textarea class="dm-tekst" id="t-erv" readonly rows="14" aria-label="Mail aan deelnemers">Onderwerp: Mag ik je iets vragen over de training?
+
+Beste [voornaam],
+
+Je hebt onlangs de [naam training] gevolgd. Fijn dat je erbij was.
+
+Voor de website draagplicht.nl ben ik op zoek naar korte ervaringen van deelnemers. Wil je in twee of drie zinnen opschrijven wat je aan de training hebt gehad? Bijvoorbeeld:
+
+- Wat doe je nu anders in je dossiers?
+- Wat was voor jou het meest bruikbare onderdeel?
+- Aan wie zou je de training aanraden?
+
+Als je meedoet, plaats ik je reactie met je naam, functie en kantoor op de website en op LinkedIn. Geef je liever alleen je voornaam, of wil je de tekst eerst zien? Laat het me weten. Je kunt je toestemming altijd weer intrekken; dan haal ik de reactie weg.
+
+Alvast dank,
+
+Eric Pothoven
+Draagplicht.nl</textarea><p class="dm-act"><button type="button" class="btn btn-primary" data-kopieer="t-erv">Kopieer mail</button></p></div></div></section>
+
   </div>
 </main>
 
@@ -558,6 +707,8 @@ https://draagplicht.nl/contact/
 </footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();
 document.addEventListener('click',function(e){
+  var o=e.target.closest('[data-kopieer-opmaak]');
+  if(o){var n=document.getElementById(o.getAttribute('data-kopieer-opmaak')),r=document.createRange(),sel=window.getSelection(),ot=o.textContent,ok=false;r.selectNodeContents(n);sel.removeAllRanges();sel.addRange(r);try{ok=document.execCommand('copy');}catch(x){}sel.removeAllRanges();o.textContent=ok?'Gekopieerd':'Selecteer en kopieer zelf';setTimeout(function(){o.textContent=ot;},2200);return;}
   var b=e.target.closest('[data-kopieer]');if(!b)return;
   var t=document.getElementById(b.getAttribute('data-kopieer')),oud=b.textContent;
   function klaar(ok){b.textContent=ok?'Gekopieerd':'Selecteer en kopieer zelf';setTimeout(function(){b.textContent=oud;},2200);}
