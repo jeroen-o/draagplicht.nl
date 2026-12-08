@@ -14,7 +14,7 @@
 :root{--hk:#5b1a22;--ak:#2e7e84;--hkt:#fff;--akt:#fff}
 body{margin:0;background:#fdfbf7;color:#1a1614;font:400 1rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
 .balk{position:sticky;top:0;z-index:5;background:#5b1a22;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px}
-.balk a{color:#fff;font-weight:600;text-decoration:none}.balk span{font-family:Georgia,serif;font-weight:700}
+.balk a{color:#fff;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.balk span{font-family:Georgia,serif;font-weight:700}
 .wrap{max-width:1240px;margin:0 auto;padding:30px 20px 70px}
 .eb{font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#266b71}
 h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.12;margin:6px 0 10px}
@@ -73,6 +73,7 @@ input[type=file]{max-width:100%;font-size:.9rem}
 .tk{background:#fff;border:1px solid rgba(26,22,20,.13);border-radius:12px;padding:16px;margin-bottom:16px}
 .tk h3{margin:0 0 10px;font-size:1rem}
 textarea{display:block;width:100%;border:1px solid rgba(26,22,20,.2);border-radius:10px;padding:12px;background:#fdfbf7;color:#1a1614;font:400 .93rem/1.55 inherit;font-family:inherit;resize:vertical}
+@media(max-width:800px){input:not([type=checkbox]):not([type=color]):not([type=file]),select,textarea{font-size:16px!important}}
 .let{background:#efe7dc;border-left:4px solid #6e2030;border-radius:10px;padding:14px 18px;font-size:.93rem}
 @media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}.form{position:static;max-height:none;overflow:visible}}
 @media(max-width:640px){.ld-g,.g2,.g3{grid-template-columns:minmax(0,1fr)}.vel{padding:22px 18px}.vel .kop{flex-direction:column-reverse}.vlogo{justify-content:flex-start;max-width:100%}.btn{flex:1 1 auto}}
