@@ -67,6 +67,7 @@ input[type=file]{max-width:100%;font-size:.9rem}
 .vvt{margin-top:auto;padding-top:9px;border-top:1px solid rgba(26,22,20,.18);font-size:8pt;color:#4a423e}
 .k.d p{overflow-wrap:anywhere}.wie{display:flex;gap:10px;align-items:flex-start}.wie img{width:19mm;height:19mm;border-radius:50%;object-fit:cover;flex:none;border:.6mm solid rgba(255,255,255,.8)}.wie p{min-width:0}.wie img[hidden]{display:none}
 /* afbeelding */
+.plaats{margin-top:22px;background:#fff;border:1px solid rgba(26,22,20,.13);border-radius:12px;padding:16px 18px}.plaats h3{margin:0 0 4px;font-family:Georgia,serif;font-size:1.15rem;color:#5e1c2a}.btn.s-li{background:#0a66c2;border-color:#0a66c2}.btn.s-li:hover{background:#084f96}.btn.s-wa{background:#128c7e;border-color:#128c7e}.btn.s-wa:hover{background:#0e6f64}.btn.s-fb{background:#1877f2;border-color:#1877f2}.btn.s-fb:hover{background:#125fc4}.hoe{margin:10px 0 0;padding-left:20px;font-size:.88rem;color:#4a423e}.hoe li{margin-bottom:3px}
 .cv{display:block;width:100%;max-width:400px;height:auto;border-radius:10px;border:1px solid rgba(26,22,20,.14)}
 /* teksten */
 .tk{background:#fff;border:1px solid rgba(26,22,20,.13);border-radius:12px;padding:16px;margin-bottom:16px}
@@ -187,6 +188,18 @@ textarea{display:block;width:100%;border:1px solid rgba(26,22,20,.2);border-radi
 <p class="toel">Staand formaat (1080 × 1350) voor LinkedIn, Instagram en Facebook. De LinkedIn-tekst hieronder past erbij.</p>
 <canvas class="cv" id="cv" width="1080" height="1350" role="img" aria-label="Afbeelding: wie draagt welk deel van de hypotheek, met je logo en contactgegevens"></canvas>
 <div class="rij"><button type="button" class="btn" id="dl">Download afbeelding</button></div>
+<div class="plaats" aria-labelledby="h-pl">
+<h3 id="h-pl">Direct plaatsen</h3>
+<p class="toel" style="margin-bottom:10px">Plaats de afbeelding met de bijbehorende tekst. De tekst komt uit de vakken hieronder; pas die eerst aan als je wilt.</p>
+<div class="rij" style="margin-top:0">
+<button type="button" class="btn" id="deelapp" hidden>Deel via een app op dit apparaat</button>
+<button type="button" class="btn s-li" id="p-li">Plaats op LinkedIn</button>
+<button type="button" class="btn s-wa" id="p-wa">Stuur via WhatsApp</button>
+<button type="button" class="btn s-fb" id="p-fb">Plaats op Facebook</button>
+</div>
+<p class="melding" id="pmeld" role="status"></p>
+<ul class="hoe"><li><strong>Deel via een app</strong> (telefoon en sommige computers): afbeelding en tekst gaan samen naar de app die je kiest.</li><li><strong>LinkedIn:</strong> het bericht opent met de tekst ingevuld en de afbeelding wordt gedownload; voeg die toe met het foto-icoon.</li><li><strong>WhatsApp:</strong> opent met het korte bericht; de afbeelding voeg je zelf toe.</li><li><strong>Facebook:</strong> laat geen tekst vooraf invullen. De tekst wordt gekopieerd en de afbeelding gedownload: plak en voeg toe.</li></ul>
+</div>
 </section>
 
 <section id="teksten" aria-labelledby="h-tk">
@@ -254,7 +267,16 @@ textarea{display:block;width:100%;border:1px solid rgba(26,22,20,.2);border-radi
   $('leeg').addEventListener('click',function(){vul(LEEGP,function(){$('melding').textContent='Alles is leeggemaakt.'})});
   $('bewaar').addEventListener('click',function(){var b=new Blob([JSON.stringify({soort:'draagplicht-klantmateriaal-profiel',versie:1,profiel:P})],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='klantmateriaal-profiel.json';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000)});
   $('laad').addEventListener('change',function(){var f=this.files[0],m=$('melding'),inp=this;if(!f)return;var r=new FileReader();r.onload=function(){try{var d=JSON.parse(r.result),q=d&&d.profiel;if(!d||d.soort!=='draagplicht-klantmateriaal-profiel'||!q)throw 0;vul(q,function(){m.textContent='Profiel geladen.'})}catch(e){m.textContent='Dit bestand is geen geldig profiel.'}inp.value=''};r.readAsText(f)});
-  $('dl').addEventListener('click',function(){$('cv').toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='draagplichtovereenkomst-'+((P.kantoor||'kantoor').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'kantoor')+'.png';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000)},'image/png')});
+  function bestandsnaam(){return 'draagplichtovereenkomst-'+((P.kantoor||'kantoor').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'kantoor')+'.png'}
+  function download(){$('cv').toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=bestandsnaam();document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},1000)},'image/png')}
+  function kopieer(t,cb){function oud(){var x=document.createElement('textarea');x.value=t;x.setAttribute('readonly','');x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}x.remove();cb(ok)}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){cb(true)},oud);else oud()}
+  function pm(t){$('pmeld').textContent=t}
+  $('dl').addEventListener('click',download);
+  $('p-li').addEventListener('click',function(){var t=$('x-li').value;window.open('https://www.linkedin.com/feed/?shareActive=true&text='+encodeURIComponent(t),'_blank','noopener');download();kopieer(t,function(ok){pm('LinkedIn is geopend en de afbeelding is gedownload. Voeg de afbeelding toe met het foto-icoon.'+(ok?' De tekst staat ook op je klembord, mocht hij niet zijn ingevuld.':''))})});
+  $('p-wa').addEventListener('click',function(){window.open('https://wa.me/?text='+encodeURIComponent($('x-wa').value),'_blank','noopener');pm('WhatsApp is geopend met het korte bericht. De afbeelding kun je downloaden en zelf toevoegen.')});
+  $('p-fb').addEventListener('click',function(){var t=$('x-li').value;window.open('https://www.facebook.com/','_blank','noopener');download();kopieer(t,function(ok){pm('Facebook is geopend en de afbeelding is gedownload. '+(ok?'De tekst staat op je klembord: plak hem in een nieuw bericht en voeg de afbeelding toe.':'Kopieer de LinkedIn-tekst hieronder, plak hem in een nieuw bericht en voeg de afbeelding toe.'))})});
+  (function(){var k=$('deelapp');if(!navigator.share||!navigator.canShare||typeof File==='undefined')return;var proef;try{proef=new File([new Blob(['x'],{type:'image/png'})],'x.png',{type:'image/png'});if(!navigator.canShare({files:[proef]}))return}catch(e){return}k.hidden=false;var klaar=null;function maak(){$('cv').toBlob(function(b){klaar=b},'image/png')}document.addEventListener('input',function(){klaar=null});k.addEventListener('pointerdown',maak);k.addEventListener('focus',maak);
+    k.addEventListener('click',function(){function ga(b){var f=new File([b],bestandsnaam(),{type:'image/png'});navigator.share({files:[f],text:$('x-li').value}).then(function(){pm('Gedeeld.')},function(e){if(e&&e.name==='AbortError')pm('Delen is geannuleerd.');else pm('Delen lukt hier niet. Gebruik een van de andere knoppen.')})}if(klaar)ga(klaar);else $('cv').toBlob(ga,'image/png')})})();
   document.addEventListener('click',function(e){var b=e.target.closest('[data-kop]');if(!b)return;var t=$(b.getAttribute('data-kop')),o=b.textContent;function k(ok){b.textContent=ok?'Gekopieerd':'Selecteer en kopieer zelf';setTimeout(function(){b.textContent=o},2200)}function oud(){t.focus();t.select();var ok=false;try{ok=document.execCommand('copy')}catch(x){}k(ok)}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t.value).then(function(){k(true)},oud);else oud()});
   vul(STD);
 })();
