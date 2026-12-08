@@ -344,6 +344,18 @@
   @media(max-width:640px){.deel-in{padding:0 20px}.deel-knoppen{width:100%}.deel-knoppen a{flex:1 1 auto;justify-content:center;padding:9px 12px}}
   @media print{.deel{display:none}}
   .deel-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  /* Deelknoppen bovenaan */
+  .deel-top{background:#faf6f0;border-bottom:1px solid rgba(26,22,20,.1);position:relative;z-index:1}
+  .deel-top-in{max-width:1240px;margin:0 auto;padding:5px 28px;display:flex;align-items:center;justify-content:flex-end;gap:6px}
+  .deel-top span.dt-l{font:600 .8rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#4a423e;margin-right:6px}
+  .deel-top a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;color:#1a1614;text-decoration:none;transition:background .2s ease,color .2s ease}
+  .deel-top a svg{width:20px;height:20px}
+  .deel-top a:hover,.deel-top a:focus-visible{color:#fff}
+  .deel-top a.d-li:hover,.deel-top a.d-li:focus-visible{background:#0a66c2}
+  .deel-top a.d-wa:hover,.deel-top a.d-wa:focus-visible{background:#128c7e}
+  .deel-top a.d-fb:hover,.deel-top a.d-fb:focus-visible{background:#1877f2}
+  @media(max-width:640px){.deel-top-in{padding:2px 12px}}
+  @media print{.deel-top{display:none}}
 </style>
 </head>
 <body>
@@ -379,6 +391,15 @@ Draagplicht.nl</a>
   window.addEventListener('resize',function(){if(window.innerWidth>1140)zet(false);});
 })();
 </script>
+
+<div class="deel-top">
+  <div class="deel-top-in" role="group" aria-label="Deel deze pagina">
+    <span class="dt-l" aria-hidden="true">Delen</span>
+    <a class="d-li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdraagplicht.nl%2Fdraagplichtovereenkomst%2F" target="_blank" rel="noopener noreferrer" aria-label="Deel op LinkedIn (opent in nieuw venster)" title="Deel op LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6.500 9.500h-3V20h3zM5 4.200a1.800 1.800 0 1 0 0 3.600 1.800 1.800 0 0 0 0-3.600zM20.500 20v-5.800c0-3-1.600-4.900-4.200-4.900-1.400 0-2.400.7-2.900 1.500V9.500h-3V20h3v-5.600c0-1.400.8-2.300 2-2.300s2 .9 2 2.300V20z"/></svg></a>
+    <a class="d-wa" href="https://wa.me/?text=Draagplichtovereenkomst%3A%20wat%20het%20is%2C%20wanneer%20je%20hem%20nodig%20hebt%20en%20hoe%20je%20hem%20opstelt%20https%3A%2F%2Fdraagplicht.nl%2Fdraagplichtovereenkomst%2F" target="_blank" rel="noopener noreferrer" aria-label="Deel op WhatsApp (opent in nieuw venster)" title="Deel op WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 20l1.300-4.200A8 8 0 1 1 8.300 18.800z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M9.300 8.200c0 3.300 2.700 6 6 6l1.100-1.600-2-1.100-.9.900c-.9-.4-1.600-1.100-2-2l.9-.9-1.100-2z" fill="currentColor"/></svg></a>
+    <a class="d-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdraagplicht.nl%2Fdraagplichtovereenkomst%2F" target="_blank" rel="noopener noreferrer" aria-label="Deel op Facebook (opent in nieuw venster)" title="Deel op Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.500 21v-7.500H16l.4-3h-2.900V8.600c0-.9.300-1.500 1.600-1.500h1.500V4.400c-.3 0-1.200-.1-2.200-.1-2.200 0-3.700 1.300-3.700 3.800v2.400H8.200v3h2.500V21z"/></svg></a>
+  </div>
+</div>
 
 <main>
   <div class="container wrap">
