@@ -316,7 +316,7 @@
   .site-nav.open .hb-1{transform:translateY(5px) rotate(45deg)}
   .site-nav.open .hb-2{opacity:0}
   .site-nav.open .hb-3{transform:translateY(-5px) rotate(-45deg)}
-  @media(max-width:1140px){
+  @media(max-width:1240px){
     .site-nav-toggle{display:inline-flex}
     .site-nav{position:sticky}
     .site-links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;padding:6px 16px 14px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(26,22,20,.10);font-size:1.05rem}
@@ -409,6 +409,7 @@ Draagplicht.nl</a>
       <a class="nav-opt" href="../wat-is-het-fiscaal-paspoort/">Uitleg tool</a>
       <a class="nav-opt" href="../specialisten/">Specialisten</a>
       <a class="nav-opt" href="./" aria-current="page">Trainingen</a>
+      <a class="nav-opt" href="../deelmateriaal/klantmateriaal/">Voor cursisten</a>
       <a class="nav-opt" href="../faq/">FAQ</a>
       <a class="nav-opt" href="../contact/">Contact</a>
       <a class="nav-tool" href="../fiscaal-paspoort/">Fiscaal Paspoort</a>
@@ -424,7 +425,7 @@ Draagplicht.nl</a>
   nav.addEventListener('click',function(e){if(e.target.closest('a'))zet(false);});
   document.addEventListener('click',function(e){if(!nav.contains(e.target))zet(false);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){zet(false);btn.focus();}});
-  window.addEventListener('resize',function(){if(window.innerWidth>1140)zet(false);});
+  window.addEventListener('resize',function(){if(window.innerWidth>1240)zet(false);});
 })();
 </script>
 
