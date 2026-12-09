@@ -11,6 +11,7 @@ De inhoud is algemene informatie voor financiële professionals en geen persoonl
 - [Specialisten](https://draagplicht.nl/specialisten/): de rol van hypotheekadviseur, (kandidaat-)notaris, belastingadviseur, familierechtadvocaat en mediator bij een draagplichtovereenkomst, en wat de tool en de opleiding per specialist opleveren
 - [Wat is het Fiscaal Paspoort?](https://draagplicht.nl/wat-is-het-fiscaal-paspoort/): uitleg van de tool: de 6 stappen, de 5 documenten, wat de tool wel en niet doet en hoe klantgegevens lokaal blijven
 - [Fiscaal Paspoort](https://draagplicht.nl/fiscaal-paspoort/): tool die in 6 stappen het eigenwoningverleden van beide partners in beeld brengt (eigenwoningreserve, overgangsrecht, aflossingsstand) en rapporten en een concept-draagplichtovereenkomst maakt; draait volledig in de browser
+- [Releasenotes Fiscaal Paspoort](https://draagplicht.nl/releasenotes/): wijzigingen per versie van de tool, versie 3.68 t/m 3.79 (december 2026)
 - [Trainingsdata](https://draagplicht.nl/trainingen/): geplande data, locatie en prijs van de workshop Fiscaal Paspoort (DFO Opleidingen) en de NVHP-masterclasses Draagplichtovereenkomst en Inventariseren fiscaal verleden; aanmelden via de aanbieder
 - [Veelgestelde vragen](https://draagplicht.nl/faq/): korte antwoorden over de draagplichtovereenkomst, de trainingen en het Fiscaal Paspoort
 - [Contact](https://draagplicht.nl/contact/): Eric Pothoven, De Esch 12, 7582 BN Losser, 06 48 965 072, Info@draagplicht.nl, KvK 88293696

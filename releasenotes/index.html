@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Releasenotes Fiscaal Paspoort 3.68 t/m 3.79 | Draagplicht.nl</title>
+<meta name="description" content="Wat is er veranderd in het Fiscaal Paspoort? Releasenotes van versie 3.68 t/m 3.79: EWR-rekenhulp, OVB-EWR, adviseursprofiel, voorpagina en correcties." />
+<link rel="canonical" href="https://draagplicht.nl/releasenotes/" />
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="icon" href="../icon-192.png" sizes="192x192" type="image/png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta name="theme-color" content="#5b1a22" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Draagplicht.nl" />
+<meta property="og:locale" content="nl_NL" />
+<meta property="og:url" content="https://draagplicht.nl/releasenotes/" />
+<meta property="og:title" content="Releasenotes Fiscaal Paspoort: versie 3.68 t/m 3.79" />
+<meta property="og:description" content="Wat is er veranderd in het Fiscaal Paspoort? Releasenotes van versie 3.68 t/m 3.79: EWR-rekenhulp, OVB-EWR, adviseursprofiel, voorpagina en correcties." />
+<meta property="og:image" content="https://draagplicht.nl/og-fiscaal-paspoort.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Deelkaart Fiscaal Paspoort: het eigenwoningverleden in 6 stappen, met foto van Eric Pothoven bij een rekenvoorbeeld." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Releasenotes Fiscaal Paspoort: versie 3.68 t/m 3.79" />
+<meta name="twitter:description" content="Wat is er veranderd in het Fiscaal Paspoort? Releasenotes van versie 3.68 t/m 3.79: EWR-rekenhulp, OVB-EWR, adviseursprofiel, voorpagina en correcties." />
+<meta name="twitter:image" content="https://draagplicht.nl/og-fiscaal-paspoort.jpg" />
+<meta name="twitter:image:alt" content="Deelkaart Fiscaal Paspoort: het eigenwoningverleden in 6 stappen, met foto van Eric Pothoven bij een rekenvoorbeeld." />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://draagplicht.nl/releasenotes/#pagina",
+   "url": "https://draagplicht.nl/releasenotes/",
+   "name": "Releasenotes Fiscaal Paspoort 3.68 t/m 3.79 | Draagplicht.nl",
+   "description": "Wat is er veranderd in het Fiscaal Paspoort? Releasenotes van versie 3.68 t/m 3.79: EWR-rekenhulp, OVB-EWR, adviseursprofiel, voorpagina en correcties.",
+   "inLanguage": "nl-NL",
+   "dateModified": "2026-12-09",
+   "isPartOf": {
+    "@id": "https://draagplicht.nl/#website"
+   },
+   "about": {
+    "@type": "WebApplication",
+    "name": "Fiscaal Paspoort",
+    "url": "https://draagplicht.nl/fiscaal-paspoort/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "softwareVersion": "3.79",
+    "releaseNotes": "https://draagplicht.nl/releasenotes/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://draagplicht.nl/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Fiscaal Paspoort",
+     "item": "https://draagplicht.nl/wat-is-het-fiscaal-paspoort/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Releasenotes",
+     "item": "https://draagplicht.nl/releasenotes/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --teal-100:#cfe1e3;--teal-300:#6ba6ab;--teal-500:#2e7e84;--teal-600:#266b71;
+    --wine-100:#f0e0e3;--wine-500:#6e2030;--wine-600:#5e1c2a;--wine-700:#4d1722;
+    --cream:#faf6f0;--paper:#fdfbf7;--ink:#1a1614;--ink-soft:#4a423e;--line:rgba(26,22,20,.12);
+    --shadow-sm:0 2px 8px rgba(15,45,48,.06);--shadow-md:0 12px 32px rgba(15,45,48,.10);
+    --serif:'Georgia','Times New Roman',serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --radius:18px;--maxw:1240px;
+  }
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+  a{color:inherit;text-decoration:none;transition:color .2s ease}
+  a:hover{color:var(--teal-500)}
+  h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
+  h1{font-size:clamp(2.1rem,4.6vw,3.4rem)}
+  h2{font-size:1.45rem;font-weight:600;margin-bottom:14px}
+  p{color:var(--ink-soft)}
+  .container{max-width:var(--maxw);margin:0 auto;padding:0 28px;width:100%}
+  .site-nav{position:sticky;top:0;z-index:50;background:rgba(253,251,247,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .site-nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding-top:8px;padding-bottom:8px}
+  .site-brand{display:inline-flex;align-items:center;gap:12px;font-family:var(--serif);font-size:1.3rem;font-weight:600;color:var(--wine-600);letter-spacing:-.01em}
+  .site-brand svg{width:52px;height:32px;display:block}
+  .site-links{display:flex;align-items:center;gap:22px;font-size:.92rem;font-weight:600}
+  .site-links a[aria-current]{color:var(--teal-600)}
+  .site-links a.nav-tool{background:var(--wine-500);color:#fff;padding:9px 18px;border-radius:999px}
+  .site-links a.nav-tool:hover{background:var(--wine-700);color:#fff}
+  .site-brand,.site-links a{white-space:nowrap}
+  main{flex:1;position:relative;overflow:hidden;padding:72px 0 96px}
+  main::before{content:'';position:absolute;top:-220px;right:-240px;width:620px;height:620px;background:radial-gradient(circle at center,var(--teal-100),transparent 65%);pointer-events:none}
+  main::after{content:'';position:absolute;bottom:-200px;left:-180px;width:480px;height:480px;background:radial-gradient(circle at center,var(--wine-100),transparent 70%);pointer-events:none}
+  .wrap{position:relative;z-index:1}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--teal-600);margin-bottom:22px}
+  .eyebrow::before{content:'';width:30px;height:1.5px;background:var(--teal-500)}
+  .lede{font-size:1.12rem;max-width:620px;margin-top:20px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+  .btn-primary{background:var(--teal-500);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-primary:hover{background:var(--teal-600);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-md)}
+  .btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:#fff}
+  .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;margin-top:64px;align-items:start}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow-sm)}
+  .card.dark{background:var(--wine-600);border-color:transparent;color:#fff;box-shadow:var(--shadow-md)}
+  .card.dark h2{color:#fff}
+  .who{color:rgba(255,255,255,.75);margin-bottom:22px}
+  dl{display:grid;grid-template-columns:auto 1fr;gap:14px 24px;border-top:1px solid rgba(255,255,255,.18);padding-top:22px}
+  dt{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);padding-top:5px}
+  dd{font-size:1.05rem;font-variant-numeric:tabular-nums}
+  dd a{border-bottom:1px solid rgba(255,255,255,.4)}
+  dd a:hover{color:#fff;border-color:#fff}
+  .list{list-style:none}
+  .list li{position:relative;padding:14px 0 14px 28px;border-top:1px solid var(--line);color:var(--ink-soft)}
+  .list li:first-child{border-top:0;padding-top:4px}
+  .list li::before{content:'';position:absolute;left:0;top:27px;width:12px;height:2px;background:var(--teal-500)}
+  .list li:first-child::before{top:17px}
+  .list strong{display:block;color:var(--ink);font-weight:600}
+  .note{font-size:.95rem;margin-top:20px}
+  .note a{color:var(--teal-600);font-weight:600;border-bottom:1px solid var(--teal-300)}
+  footer{background:var(--ink);color:rgba(255,255,255,.7);padding:36px 0;font-size:.86rem}
+  .footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+  footer a{color:rgba(255,255,255,.85)}
+  footer a:hover{color:var(--teal-300)}
+  a:focus-visible{outline:2px solid var(--teal-500);outline-offset:3px;border-radius:4px}
+  @media(max-width:860px){.grid{grid-template-columns:1fr;margin-top:44px}main{padding:48px 0 64px}}
+  @media(max-width:640px){.site-links a.nav-opt{display:none}.site-brand{font-size:1rem;gap:8px}.site-brand svg{width:40px;height:25px}.site-links a.nav-tool{padding:8px 13px;font-size:.84rem}.site-nav-inner{min-height:58px;gap:10px}.card{padding:24px}dl{grid-template-columns:1fr;gap:2px 0}dd{margin-bottom:12px}.btn{width:100%;justify-content:center}}
+  /* Hamburgermenu op mobiel */
+  .site-nav-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-10px;padding:0;border:0;background:none;color:var(--ink);cursor:pointer;border-radius:10px;-webkit-tap-highlight-color:transparent}
+  .site-nav-toggle:focus-visible{outline:2px solid var(--teal-600);outline-offset:-4px}
+  .site-nav-toggle line{transition:transform .2s ease,opacity .2s ease;transform-origin:12px 12px}
+  .site-nav.open .hb-1{transform:translateY(5px) rotate(45deg)}
+  .site-nav.open .hb-2{opacity:0}
+  .site-nav.open .hb-3{transform:translateY(-5px) rotate(-45deg)}
+  @media(max-width:1240px){
+    .site-nav-toggle{display:inline-flex}
+    .site-nav{position:sticky}
+    .site-links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;padding:6px 16px 14px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(26,22,20,.10);font-size:1.05rem}
+    .site-nav.open .site-links{display:flex}
+    .site-links a,.site-links a.nav-opt,.site-links a.dp-opt{display:block;padding:14px 4px;border-top:1px solid var(--line);background:none;color:var(--ink);border-radius:0;font-size:inherit}
+    .site-links a:first-child{border-top:0}
+    .site-links a[aria-current]{color:var(--teal-600)}
+    .site-links a.nav-tool{margin-top:10px;border-top:0;background:var(--wine-500,#6e2030);color:#fff;text-align:center;border-radius:999px;padding:13px 18px}
+  }
+  @media(prefers-reduced-motion:reduce){.site-nav-toggle line{transition:none}}
+  /* Mobiel: ruimere tikvlakken */
+  @media(max-width:640px){footer a{display:inline-block;padding:11px 2px}.site-brand{padding:8px 0}dd a{display:inline-block;padding:7px 0}.note a{display:inline-block;padding:10px 0}}
+  /* Deelknoppen */
+  .deel{background:#faf6f0;border-top:1px solid rgba(26,22,20,.12);padding:26px 0;position:relative;z-index:1}
+  .deel-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap}
+  .deel-kop{font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;font-weight:600;color:#1a1614;margin:0}
+  .deel-knoppen{display:flex;flex-wrap:wrap;gap:10px}
+  .deel-knoppen a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:9px 18px;border-radius:999px;background:#fff;border:1px solid rgba(26,22,20,.16);color:#1a1614;font:600 .92rem/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;text-decoration:none;transition:background .2s ease,color .2s ease,border-color .2s ease}
+  .deel-knoppen a:hover,.deel-knoppen a:focus-visible{color:#fff;border-color:transparent}
+  .deel-knoppen a.d-li:hover,.deel-knoppen a.d-li:focus-visible{background:#0a66c2}
+  .deel-knoppen a.d-wa:hover,.deel-knoppen a.d-wa:focus-visible{background:#128c7e}
+  .deel-knoppen a.d-fb:hover,.deel-knoppen a.d-fb:focus-visible{background:#1877f2}
+  .deel-knoppen svg{flex:none}
+  @media(max-width:640px){.deel-in{padding:0 20px}.deel-knoppen{width:100%}.deel-knoppen a{flex:1 1 auto;justify-content:center;padding:9px 12px}}
+  @media print{.deel{display:none}}
+  .deel-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  /* Deelknoppen bovenaan */
+  .deel-top{background:#faf6f0;border-bottom:1px solid rgba(26,22,20,.1);position:relative;z-index:1}
+  .deel-top-in{max-width:1240px;margin:0 auto;padding:5px 28px;display:flex;align-items:center;justify-content:flex-end;gap:6px}
+  .deel-top span.dt-l{font:600 .8rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#4a423e;margin-right:6px}
+  .deel-top a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;color:#1a1614;text-decoration:none;transition:background .2s ease,color .2s ease}
+  .deel-top a svg{width:20px;height:20px}
+  .deel-top a:hover,.deel-top a:focus-visible{color:#fff}
+  .deel-top a.d-li:hover,.deel-top a.d-li:focus-visible{background:#0a66c2}
+  .deel-top a.d-wa:hover,.deel-top a.d-wa:focus-visible{background:#128c7e}
+  .deel-top a.d-fb:hover,.deel-top a.d-fb:focus-visible{background:#1877f2}
+  @media(max-width:640px){.deel-top-in{padding:2px 12px}}
+  @media print{.deel-top{display:none}}
+
+  /* Releasenotes */
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .rn{margin-top:48px;max-width:900px}
+  .rn h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(1.5rem,3.2vw,1.95rem);margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--teal-500)}
+  .rn p{line-height:1.65}
+  .rn-box{background:#e6f1f2;border-left:4px solid var(--teal-500);border-radius:10px;padding:18px 22px;margin-top:18px}
+  .rn-box.warn{background:#f8ebee;border-left-color:var(--wine-600)}
+  .rn-box h3{margin:0 0 8px;font:700 1rem/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--teal-600)}
+  .rn-box.warn h3{color:var(--wine-600)}
+  .rn-box ul{margin:0;padding-left:20px;line-height:1.6}
+  .rn-box li+li{margin-top:4px}
+  .rn-tab{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.97rem;line-height:1.55}
+  .rn-tab thead th{background:var(--teal-600);color:#fff;text-align:left;padding:12px 16px;font-weight:600}
+  .rn-tab tbody th,.rn-tab td{padding:14px 16px;border-top:1px solid var(--line);vertical-align:top;text-align:left}
+  .rn-tab tbody th{width:150px;font-weight:700;white-space:nowrap}
+  .rn-tab tbody tr:nth-child(even){background:#fdfbf7}
+  .rn-v{display:inline-block;min-width:46px;color:var(--wine-600)}
+  .rn-s{color:var(--teal-600)}
+  .rn-voet{margin-top:18px;font-size:.92rem;color:var(--ink-soft)}
+  .rn-voet a{color:var(--teal-600);font-weight:600}
+  @media(max-width:640px){
+    .rn-tab thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    .rn-tab,.rn-tab tbody,.rn-tab tr,.rn-tab th,.rn-tab td{display:block;width:auto}
+    .rn-tab tbody th{width:auto;padding:14px 16px 0;border-top:1px solid var(--line)}
+    .rn-tab tbody tr:first-child th{border-top:0}
+    .rn-tab td{border-top:0;padding:6px 16px 14px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Hoofdnavigatie">
+  <div class="container site-nav-inner">
+    <a class="site-brand" href="../"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1276 790"><clipPath id="m"><path d="M200 0H1276V675A115 115 0 0 1 1161 790H0V200A200 200 0 0 1 200 0Z"/></clipPath><g clip-path="url(#m)"><rect width="1276" height="790" fill="#35838f"/><path d="M0 720L403 267 823 502 1276 50V790H0Z" fill="#5b1a22"/><polyline points="-40,765 403,267 823,502 1316,10" fill="none" stroke="#fff" stroke-width="80" stroke-linejoin="round"/><circle cx="403" cy="267" r="112" fill="#fff"/><circle cx="823" cy="502" r="112" fill="#fff"/></g></svg>
+Draagplicht.nl</a>
+    <button type="button" class="site-nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-links-menu">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line class="hb-1" x1="4" y1="7" x2="20" y2="7"/><line class="hb-2" x1="4" y1="12" x2="20" y2="12"/><line class="hb-3" x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <div class="site-links" id="site-links-menu">
+      <a class="nav-opt" href="../">Home</a>
+      <a class="nav-opt" href="../draagplichtovereenkomst/">Draagplichtovereenkomst</a>
+      <a class="nav-opt" href="../wat-is-het-fiscaal-paspoort/">Uitleg tool</a>
+      <a class="nav-opt" href="../specialisten/">Specialisten</a>
+      <a class="nav-opt" href="../trainingen/">Trainingen</a>
+      <a class="nav-opt" href="../deelmateriaal/klantmateriaal/">Voor cursisten</a>
+      <a class="nav-opt" href="../faq/">FAQ</a>
+      <a class="nav-opt" href="../contact/">Contact</a>
+      <a class="nav-tool" href="../fiscaal-paspoort/">Fiscaal Paspoort</a>
+    </div>
+  </div>
+</nav>
+<script>
+(function(){
+  var nav=document.querySelector('.site-nav'),btn=nav&&nav.querySelector('.site-nav-toggle');
+  if(!btn)return;
+  function zet(open){nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');btn.setAttribute('aria-label',open?'Menu sluiten':'Menu');}
+  btn.addEventListener('click',function(e){e.stopPropagation();zet(!nav.classList.contains('open'));});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))zet(false);});
+  document.addEventListener('click',function(e){if(!nav.contains(e.target))zet(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){zet(false);btn.focus();}});
+  window.addEventListener('resize',function(){if(window.innerWidth>1240)zet(false);});
+})();
+</script>
+
+
+<main>
+  <div class="container wrap">
+    <span class="eyebrow">Fiscaal Paspoort</span>
+    <h1>Releasenotes Fiscaal Paspoort</h1>
+    <p class="lede">Versie 3.68 t/m 3.79 &middot; december 2026</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="../fiscaal-paspoort/">Open het Fiscaal Paspoort <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn btn-ghost" href="../wat-is-het-fiscaal-paspoort/">Uitleg van de tool</a>
+    </div>
+
+    <section class="rn" aria-labelledby="rn-sam">
+      <h2 id="rn-sam">Samenvatting</h2>
+      <p>In deze twaalf versies is de tool op drie punten sterker geworden: <strong>nieuwe hulpmiddelen</strong> voor de adviseur (EWR-rekenhulp, OVB-EWR, adviseursprofiel met voorpagina), <strong>meer zekerheid in de berekening</strong> (een reeks correcties, afgedekt met een uitgebreide test) en <strong>een duidelijker weergave</strong> in stappen en rapporten.</p>
+      <div class="rn-box">
+        <h3>Wat merkt u er direct van?</h3>
+        <ul>
+          <li>Op elke EWR-regel staat een knop <strong>Bereken EWR</strong>.</li>
+          <li>Stap 5 toont ook zonder overgangsrecht een uitkomst voor twee personen (kaart Wettelijke regeling).</li>
+          <li>De <strong>pauze</strong> bij aflossingsstanden werkt in beide invoerwijzen hetzelfde.</li>
+          <li>BEWS-pakketten worden van <strong>oud naar nieuw</strong> gevuld.</li>
+          <li>Rapporten krijgen op wens een <strong>voorpagina met uw logo en gegevens</strong>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="rn" aria-labelledby="rn-nieuw">
+      <h2 id="rn-nieuw">Nieuw</h2>
+      <table class="rn-tab"><caption class="vh">Nieuwe functies per versie</caption><thead><tr><th scope="col">Versie en soort</th><th scope="col">Wijziging</th></tr></thead><tbody><tr><th scope="row"><span class="rn-v">3.68</span><span class="rn-s">Nieuw</span></th><td><strong>EWR-rekenhulp.</strong> Bij elke EWR-regel (stap 2) staat de knop Bereken EWR. Vervreemdingssaldo = verkoopprijs min verkoopkosten min eigenwoningschuld direct vóór verkoop (art. 3.119aa lid 1 Wet IB 2001), voor het eigen aandeel. Het bedragveld blijft invulbaar; de uitkomst komt pas na Overnemen in het veld.</td></tr><tr><th scope="row"><span class="rn-v">3.68</span><span class="rn-s">Nieuw</span></th><td><strong>Uitkomst zonder overgangsrecht.</strong> Voor tweepersoonsdossiers zonder BEWS toonde stap 5 geen uitkomst. Nu verschijnt de kaart Wettelijke regeling (eigen aflossingsstand binnen eigen EWS-ruimte, rest in het paspoort, verdeling naar bezit). Het fiscaal paspoort volgt dat scenario.</td></tr><tr><th scope="row"><span class="rn-v">3.74</span><span class="rn-s">Nieuw</span></th><td><strong>Maximaal te overbruggen bedrag (OVB-EWR).</strong> Stap 2: veld en vinkje per persoon, met verwijzing naar art. 3.119f lid 3 Wet IB 2001. Het nieuwe leningdeel OVB-EWR (ingebrachte EWR min maximale overbrugging) is aflossingsvrij en tijdelijk, staat buiten de flatgebouwen en het EWS-totaal, en is zichtbaar in stap 5, de zijbalk en het paspoort.</td></tr><tr><th scope="row"><span class="rn-v">3.74</span><span class="rn-s">Nieuw</span></th><td><strong>Melding tijdelijke lening</strong> (aflossen binnen 6 maanden na realisatie EWR) in consumenten- en inventarisatierapport, draagplicht- en vorderingsdocument en casus.</td></tr><tr><th scope="row"><span class="rn-v">3.78</span><span class="rn-s">Nieuw</span></th><td><strong>Adviseursprofiel</strong> (knop in de header): logo, naam, kantoor en contactgegevens. Los van het dossier; Wissen laat het profiel staan. Export en import als JSON-bestand; bewaring in de browser waar dat mogelijk is.</td></tr><tr><th scope="row"><span class="rn-v">3.78</span><span class="rn-s">Nieuw</span></th><td><strong>Voorpagina</strong> in het Inventarisatie- en Consumentenrapport met logo, rapporttitel, klantnamen en adviseursgegevens (aan/uit te zetten).</td></tr></tbody></table>
+    </section>
+
+    <section class="rn" aria-labelledby="rn-weer">
+      <h2 id="rn-weer">Weergave, waarschuwingen en veiligheid</h2>
+      <table class="rn-tab"><caption class="vh">Wijzigingen in weergave, waarschuwingen en veiligheid per versie</caption><thead><tr><th scope="col">Versie en soort</th><th scope="col">Wijziging</th></tr></thead><tbody><tr><th scope="row"><span class="rn-v">3.70</span><span class="rn-s">Rapport</span></th><td>Consumentenrapport: bij leningdelen uit een aflossingsstand staat het aantal maanden dat de aftrek nog loopt (vanaf passeerdatum) in plaats van de einddatum. Geldt voor de leningdeelkaart, de uitleg en het overzicht Tot wanneer heb je renteaftrek. BEWS en nieuwe leningen tonen nog de datum.</td></tr><tr><th scope="row"><span class="rn-v">3.71</span><span class="rn-s">Weergave</span></th><td>Einddatum leningdeel staat direct voor Einde renteaftrek. Rode waarschuwing als de renteaftrek na de einddatum van het leningdeel ligt (alleen waarschuwing).</td></tr><tr><th scope="row"><span class="rn-v">3.72</span><span class="rn-s">Tekst</span></th><td>Verkoopkosten-toelichting uitgebreid met boeterente en overbruggingsrente conform de Belastingdienst.</td></tr><tr><th scope="row"><span class="rn-v">3.73</span><span class="rn-s">Controle</span></th><td>Stap 5: rode melding als een EWS (nieuw recht) op Aflossingsvrij staat (niet toegestaan, geen renteaftrek). Bedrag en aflosvorm worden rood gemarkeerd.</td></tr><tr><th scope="row"><span class="rn-v">3.76</span><span class="rn-s">Gebruik</span></th><td>Escape sluit de EWR-rekenhulp.</td></tr><tr><th scope="row"><span class="rn-v">3.78</span><span class="rn-s">Gebruik</span></th><td>Toelichting achter de i-icoontjes in de rekenhulp staat in een vast paneel onder de velden (sluit met de i, het kruisje of Escape) in plaats van een zwevende popover over de invoervelden.</td></tr><tr><th scope="row"><span class="rn-v">3.79</span><span class="rn-s">Veiligheid</span></th><td>Klantnamen met speciale tekens worden in de meldingen op stap 4 veilig weergegeven (relevant bij import van een dossier uit onbekende bron).</td></tr></tbody></table>
+    </section>
+
+    <section class="rn" aria-labelledby="rn-let">
+      <h2 id="rn-let">Let op bij gebruik</h2>
+      <div class="rn-box warn">
+        <h3>Wijzigingen die uitkomsten kunnen beïnvloeden</h3>
+        <ul>
+          <li><strong>3.76</strong>: bij hoge eigen middelen of EWR kan het toegepaste EWS lager uitkomen dan voorheen.</li>
+          <li><strong>3.79</strong>: dossiers met een ingevulde pauze bij aflossingsstanden kunnen een andere resterende looptijd en einde renteaftrek tonen.</li>
+          <li><strong>3.75</strong>: alleen de verdeling over BEWS-pakketten verandert, niet de totalen.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="rn" aria-labelledby="rn-kw">
+      <h2 id="rn-kw">Kwaliteitscontrole van versie 3.79</h2>
+      <p>Versie 3.79 is getest met ruim 1.200 willekeurig samengestelde dossiers tegen een onafhankelijke herberekening (uitkomsten, opslaan en weer inladen, omwisseling van partners, vordering en rapporten), 600 dossiers voor de pauze, en een vergelijking met de vorige versies (zonder pauze identieke uitkomsten). Daarnaast zijn het adviseursprofiel, de voorpagina, de mobiele weergave, de rekenhulp en de veilige weergave van namen getest. De BEWS-volgorde is vergeleken met eerdere versies en niet afzonderlijk herberekend; externe links en de printdialoog zijn niet getest.</p>
+      <p class="rn-voet">Informatief, geen advies. Zie de <a href="../disclaimer/">disclaimer</a>.</p>
+    </section>
+  </div>
+</main>
+
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>&copy; <span id="year"></span> Draagplicht.nl &middot; Eric Pothoven &middot; KvK&nbsp;88293696</div>
+      <div><a href="../">Home</a> &middot; <a href="../draagplichtovereenkomst/">Draagplichtovereenkomst</a> &middot; <a href="../specialisten/">Specialisten</a> &middot; <a href="../wat-is-het-fiscaal-paspoort/">Uitleg tool</a> &middot; <a href="../fiscaal-paspoort/">Fiscaal Paspoort</a> &middot; <a href="../faq/">FAQ</a> &middot; <a href="mailto:Info@draagplicht.nl">Info@draagplicht.nl</a> &middot; <a href="../releasenotes/">Releasenotes</a> &middot; <a href="../deelmateriaal/">Deelmateriaal</a> &middot; <a href="../privacy/">Privacy</a> &middot; <a href="../disclaimer/">Disclaimer</a></div>
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
